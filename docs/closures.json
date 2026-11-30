@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-29T18:29:12.257186+00:00",
+  "generated": "2026-11-30T23:05:33.495931+00:00",
   "source": "Ville de Montréal — Entraves et travaux en cours",
   "source_url": "https://donnees.montreal.ca/dataset/667342f7-f667-4c3c-9837-65e81312cd8d",
   "attribution": "Données: Ville de Montréal",
@@ -12,11 +12,11 @@
   "radius_m": 1000,
   "horizon_days": 14,
   "counts": {
-    "scanned": 1398,
+    "scanned": 1451,
     "in_radius": 143,
-    "reported": 140,
-    "active": 108,
-    "upcoming": 32
+    "reported": 137,
+    "active": 124,
+    "upcoming": 13
   },
   "closures": [
     {
@@ -1889,7 +1889,7 @@
       "start_date": "2026-11-30",
       "end_date": "2026-12-02",
       "status": "Permis émis",
-      "state": "upcoming",
+      "state": "active",
       "street_closed": false,
       "distance_m": 389
     },
@@ -2441,7 +2441,7 @@
       "start_date": "2026-11-30",
       "end_date": "2026-12-18",
       "status": "Permis émis",
-      "state": "upcoming",
+      "state": "active",
       "street_closed": true,
       "distance_m": 438
     },
@@ -2678,148 +2678,6 @@
       "state": "active",
       "street_closed": false,
       "distance_m": 442
-    },
-    {
-      "id": "6b0885e42889b2709fc76a80",
-      "permit_id": "OCC-2611IZ22295365",
-      "reason": "Égouts et aqueducs - Réhabilitation",
-      "zone": "Guy entre Saint-Jacques et Guy",
-      "borough": "Ville-Marie",
-      "organization": "Pronex Excavation",
-      "streets": [
-        "rue Guy",
-        "rue Saint-Antoine Ouest"
-      ],
-      "segments": [
-        {
-          "street": "rue Saint-Antoine Ouest",
-          "from": "Lusignan",
-          "to": "Guy",
-          "impact": "Rue barrée",
-          "sidewalk": "Obstrué (un passage piéton de 1,5 m est conservé)",
-          "bike_path": "Obstruée",
-          "lines": [
-            [
-              [
-                -73.57077,
-                45.49376
-              ],
-              [
-                -73.57142,
-                45.49323
-              ]
-            ],
-            [
-              [
-                -73.57142,
-                45.49323
-              ],
-              [
-                -73.57228,
-                45.49253
-              ]
-            ],
-            [
-              [
-                -73.57228,
-                45.49253
-              ],
-              [
-                -73.57304,
-                45.49193
-              ]
-            ]
-          ],
-          "located": "between"
-        },
-        {
-          "street": "rue Guy",
-          "from": "Saint-Jacques",
-          "to": "Guy",
-          "impact": "Rue barrée",
-          "sidewalk": "Obstrué (un passage piéton de 1,5 m est conservé)",
-          "bike_path": "Barrée",
-          "lines": [
-            [
-              [
-                -73.57322,
-                45.49298
-              ],
-              [
-                -73.57495,
-                45.49379
-              ]
-            ],
-            [
-              [
-                -73.56774,
-                45.49037
-              ],
-              [
-                -73.56996,
-                45.49143
-              ]
-            ],
-            [
-              [
-                -73.56996,
-                45.49143
-              ],
-              [
-                -73.57175,
-                45.49227
-              ]
-            ],
-            [
-              [
-                -73.57175,
-                45.49227
-              ],
-              [
-                -73.57228,
-                45.49253
-              ]
-            ],
-            [
-              [
-                -73.57228,
-                45.49253
-              ],
-              [
-                -73.5728,
-                45.49277
-              ]
-            ],
-            [
-              [
-                -73.5728,
-                45.49277
-              ],
-              [
-                -73.57306,
-                45.4929
-              ]
-            ],
-            [
-              [
-                -73.57306,
-                45.4929
-              ],
-              [
-                -73.57322,
-                45.49298
-              ]
-            ]
-          ],
-          "located": "near-point"
-        }
-      ],
-      "start_date": "2026-10-22",
-      "end_date": "2026-11-29",
-      "status": "Permis émis",
-      "state": "active",
-      "street_closed": true,
-      "distance_m": 448
     },
     {
       "id": "6b05dc3b667abf5dcf0612ae",
@@ -3126,220 +2984,6 @@
       "distance_m": 462
     },
     {
-      "id": "6b088b2c667abf5dcf1587c2",
-      "permit_id": "OCC-2611JX22311188",
-      "reason": "Égouts et aqueducs - Excavation",
-      "zone": "136 entre 720 et 720",
-      "borough": "Le Sud-Ouest",
-      "organization": "Pronex Excavation",
-      "streets": [
-        "route 136",
-        "rue Guy",
-        "rue Saint-Antoine Ouest"
-      ],
-      "segments": [
-        {
-          "street": "rue Saint-Antoine Ouest",
-          "from": "Guy",
-          "to": "Richmond",
-          "impact": "Rue barrée",
-          "sidewalk": "Obstrué (un passage piéton de 1,5 m est conservé)",
-          "bike_path": "Obstruée",
-          "lines": [
-            [
-              [
-                -73.57142,
-                45.49323
-              ],
-              [
-                -73.57228,
-                45.49253
-              ]
-            ],
-            [
-              [
-                -73.57228,
-                45.49253
-              ],
-              [
-                -73.57304,
-                45.49193
-              ]
-            ]
-          ],
-          "located": "between"
-        },
-        {
-          "street": "rue Guy",
-          "from": "Saint-Jacques",
-          "to": "Guy",
-          "impact": "Rue barrée",
-          "sidewalk": "Aucun impact / non applicable",
-          "bike_path": "Barrée",
-          "lines": [
-            [
-              [
-                -73.57322,
-                45.49298
-              ],
-              [
-                -73.57495,
-                45.49379
-              ]
-            ],
-            [
-              [
-                -73.56996,
-                45.49143
-              ],
-              [
-                -73.57175,
-                45.49227
-              ]
-            ],
-            [
-              [
-                -73.57175,
-                45.49227
-              ],
-              [
-                -73.57228,
-                45.49253
-              ]
-            ],
-            [
-              [
-                -73.57228,
-                45.49253
-              ],
-              [
-                -73.5728,
-                45.49277
-              ]
-            ],
-            [
-              [
-                -73.5728,
-                45.49277
-              ],
-              [
-                -73.57306,
-                45.4929
-              ]
-            ],
-            [
-              [
-                -73.57306,
-                45.4929
-              ],
-              [
-                -73.57322,
-                45.49298
-              ]
-            ]
-          ],
-          "located": "near-point"
-        },
-        {
-          "street": "route 136",
-          "from": "720",
-          "to": "720",
-          "impact": "Voie de circulation obstruée",
-          "sidewalk": "Aucun impact / non applicable",
-          "bike_path": "Aucun impact / non applicable",
-          "lines": [
-            [
-              [
-                -73.57275,
-                45.49253
-              ],
-              [
-                -73.57192,
-                45.49306
-              ],
-              [
-                -73.57106,
-                45.4935
-              ],
-              [
-                -73.56687,
-                45.49512
-              ],
-              [
-                -73.56584,
-                45.4957
-              ],
-              [
-                -73.56494,
-                45.49638
-              ],
-              [
-                -73.56426,
-                45.49714
-              ],
-              [
-                -73.56387,
-                45.49789
-              ],
-              [
-                -73.56364,
-                45.49891
-              ],
-              [
-                -73.56355,
-                45.50028
-              ],
-              [
-                -73.56331,
-                45.50088
-              ]
-            ],
-            [
-              [
-                -73.57289,
-                45.49263
-              ],
-              [
-                -73.572,
-                45.4932
-              ],
-              [
-                -73.57077,
-                45.49379
-              ]
-            ],
-            [
-              [
-                -73.57462,
-                45.49107
-              ],
-              [
-                -73.57275,
-                45.49253
-              ]
-            ],
-            [
-              [
-                -73.57477,
-                45.49116
-              ],
-              [
-                -73.57289,
-                45.49263
-              ]
-            ]
-          ],
-          "located": "near-point"
-        }
-      ],
-      "start_date": "2026-10-22",
-      "end_date": "2026-11-29",
-      "status": "Permis émis",
-      "state": "active",
-      "street_closed": true,
-      "distance_m": 464
-    },
-    {
       "id": "6af239172889b2709f582798",
       "permit_id": "OCC-2611IB14418638",
       "reason": "Construction/rénovation sans excavation",
@@ -3445,7 +3089,7 @@
       "start_date": "2026-11-30",
       "end_date": "2026-12-18",
       "status": "Permis émis",
-      "state": "upcoming",
+      "state": "active",
       "street_closed": true,
       "distance_m": 478
     },
@@ -3560,6 +3204,56 @@
       "state": "upcoming",
       "street_closed": false,
       "distance_m": 498
+    },
+    {
+      "id": "6b006ca7667abf5dcff2ee4f",
+      "permit_id": "OCC-2611HF17046516",
+      "reason": "Construction/rénovation sans excavation",
+      "zone": "Sainte-Catherine entre Drummond et Montagne",
+      "borough": "Ville-Marie",
+      "organization": "Vitreco inc.",
+      "streets": [
+        "rue Sainte-Catherine Ouest"
+      ],
+      "segments": [
+        {
+          "street": "rue Sainte-Catherine Ouest",
+          "from": "Drummond",
+          "to": "Montagne",
+          "impact": "Aucun impact / non applicable",
+          "sidewalk": "Obstrué (un passage piéton de 1,5 m est conservé)",
+          "bike_path": "Aucun impact / non applicable",
+          "lines": [
+            [
+              [
+                -73.57359,
+                45.49933
+              ],
+              [
+                -73.57428,
+                45.49864
+              ]
+            ],
+            [
+              [
+                -73.57428,
+                45.49864
+              ],
+              [
+                -73.57503,
+                45.49788
+              ]
+            ]
+          ],
+          "located": "between"
+        }
+      ],
+      "start_date": "2026-12-02",
+      "end_date": "2026-12-02",
+      "status": "Permis émis",
+      "state": "upcoming",
+      "street_closed": false,
+      "distance_m": 500
     },
     {
       "id": "6af31d9d2889b2709f5c3c30",
@@ -4337,7 +4031,7 @@
       "start_date": "2026-11-30",
       "end_date": "2026-12-02",
       "status": "Permis émis",
-      "state": "upcoming",
+      "state": "active",
       "street_closed": false,
       "distance_m": 549
     },
@@ -4497,7 +4191,7 @@
       "start_date": "2026-11-30",
       "end_date": "2026-12-04",
       "status": "Permis émis",
-      "state": "upcoming",
+      "state": "active",
       "street_closed": false,
       "distance_m": 559
     },
@@ -4641,6 +4335,48 @@
       ],
       "segments": [
         {
+          "street": "rue de Versailles",
+          "from": "Barré",
+          "to": "Notre-Dame",
+          "impact": "Aucun impact / non applicable",
+          "sidewalk": "Obstrué (un passage piéton de 1,5 m est conservé)",
+          "bike_path": "Aucun impact / non applicable",
+          "lines": [
+            [
+              [
+                -73.56526,
+                45.49102
+              ],
+              [
+                -73.56609,
+                45.49139
+              ]
+            ]
+          ],
+          "located": "between"
+        },
+        {
+          "street": "rue de l'Aqueduc",
+          "from": "Barré",
+          "to": "Notre-Dame",
+          "impact": "Aucun impact / non applicable",
+          "sidewalk": "Obstrué (un passage piéton de 1,5 m est conservé)",
+          "bike_path": "Aucun impact / non applicable",
+          "lines": [
+            [
+              [
+                -73.56459,
+                45.49185
+              ],
+              [
+                -73.56539,
+                45.49221
+              ]
+            ]
+          ],
+          "located": "between"
+        },
+        {
           "street": "rue Barré",
           "from": "Montagne",
           "to": "Versailles",
@@ -4676,48 +4412,6 @@
               [
                 -73.56403,
                 45.49253
-              ]
-            ]
-          ],
-          "located": "between"
-        },
-        {
-          "street": "rue de l'Aqueduc",
-          "from": "Barré",
-          "to": "Notre-Dame",
-          "impact": "Aucun impact / non applicable",
-          "sidewalk": "Obstrué (un passage piéton de 1,5 m est conservé)",
-          "bike_path": "Aucun impact / non applicable",
-          "lines": [
-            [
-              [
-                -73.56459,
-                45.49185
-              ],
-              [
-                -73.56539,
-                45.49221
-              ]
-            ]
-          ],
-          "located": "between"
-        },
-        {
-          "street": "rue de Versailles",
-          "from": "Barré",
-          "to": "Notre-Dame",
-          "impact": "Aucun impact / non applicable",
-          "sidewalk": "Obstrué (un passage piéton de 1,5 m est conservé)",
-          "bike_path": "Aucun impact / non applicable",
-          "lines": [
-            [
-              [
-                -73.56526,
-                45.49102
-              ],
-              [
-                -73.56609,
-                45.49139
               ]
             ]
           ],
@@ -5151,7 +4845,7 @@
       "start_date": "2026-11-30",
       "end_date": "2026-12-01",
       "status": "Permis émis",
-      "state": "upcoming",
+      "state": "active",
       "street_closed": false,
       "distance_m": 604
     },
@@ -5914,77 +5608,6 @@
       ],
       "segments": [
         {
-          "street": "boulevard Robert-Bourassa",
-          "from": "Belmont",
-          "to": "René-Lévesque",
-          "impact": "Voie de stationnement et voie de circulation obstruées",
-          "sidewalk": "Obstrué (un passage piéton de 1,5 m est conservé)",
-          "bike_path": "Aucun impact / non applicable",
-          "lines": [
-            [
-              [
-                -73.56519,
-                45.50089
-              ],
-              [
-                -73.56601,
-                45.50133
-              ]
-            ],
-            [
-              [
-                -73.56601,
-                45.50133
-              ],
-              [
-                -73.56723,
-                45.50193
-              ]
-            ],
-            [
-              [
-                -73.56621,
-                45.50114
-              ],
-              [
-                -73.56735,
-                45.50179
-              ]
-            ],
-            [
-              [
-                -73.56532,
-                45.50071
-              ],
-              [
-                -73.56621,
-                45.50114
-              ]
-            ],
-            [
-              [
-                -73.56735,
-                45.50179
-              ],
-              [
-                -73.56747,
-                45.50188
-              ]
-            ],
-            [
-              [
-                -73.56723,
-                45.50193
-              ],
-              [
-                -73.56736,
-                45.502
-              ]
-            ]
-          ],
-          "located": "between"
-        },
-        {
           "street": "boulevard René-Lévesque Ouest",
           "from": "Robert-Bourassa",
           "to": "Mansfield",
@@ -6084,6 +5707,77 @@
             ]
           ],
           "located": "between"
+        },
+        {
+          "street": "boulevard Robert-Bourassa",
+          "from": "Belmont",
+          "to": "René-Lévesque",
+          "impact": "Voie de stationnement et voie de circulation obstruées",
+          "sidewalk": "Obstrué (un passage piéton de 1,5 m est conservé)",
+          "bike_path": "Aucun impact / non applicable",
+          "lines": [
+            [
+              [
+                -73.56519,
+                45.50089
+              ],
+              [
+                -73.56601,
+                45.50133
+              ]
+            ],
+            [
+              [
+                -73.56601,
+                45.50133
+              ],
+              [
+                -73.56723,
+                45.50193
+              ]
+            ],
+            [
+              [
+                -73.56621,
+                45.50114
+              ],
+              [
+                -73.56735,
+                45.50179
+              ]
+            ],
+            [
+              [
+                -73.56532,
+                45.50071
+              ],
+              [
+                -73.56621,
+                45.50114
+              ]
+            ],
+            [
+              [
+                -73.56735,
+                45.50179
+              ],
+              [
+                -73.56747,
+                45.50188
+              ]
+            ],
+            [
+              [
+                -73.56723,
+                45.50193
+              ],
+              [
+                -73.56736,
+                45.502
+              ]
+            ]
+          ],
+          "located": "between"
         }
       ],
       "start_date": "2026-11-28",
@@ -6149,7 +5843,7 @@
       "start_date": "2026-11-30",
       "end_date": "2026-12-04",
       "status": "Permis émis",
-      "state": "upcoming",
+      "state": "active",
       "street_closed": false,
       "distance_m": 631
     },
@@ -6389,7 +6083,7 @@
       "start_date": "2026-11-30",
       "end_date": "2026-12-04",
       "status": "Permis émis",
-      "state": "upcoming",
+      "state": "active",
       "street_closed": false,
       "distance_m": 659
     },
@@ -6469,7 +6163,7 @@
       "start_date": "2026-11-30",
       "end_date": "2026-12-01",
       "status": "Permis émis",
-      "state": "upcoming",
+      "state": "active",
       "street_closed": false,
       "distance_m": 670
     },
@@ -6559,7 +6253,7 @@
       "start_date": "2026-11-30",
       "end_date": "2026-12-04",
       "status": "Permis émis",
-      "state": "upcoming",
+      "state": "active",
       "street_closed": true,
       "distance_m": 684
     },
@@ -6794,70 +6488,6 @@
       "distance_m": 707
     },
     {
-      "id": "6af1f23f2889b2709f54a9d2",
-      "permit_id": "OCC-2611HA15169668",
-      "reason": "Autre",
-      "zone": "Viger entre Square-Victoria et Robert-Bourassa",
-      "borough": "Ville-Marie",
-      "organization": "Pronex Excavation",
-      "streets": [
-        "avenue Viger Ouest"
-      ],
-      "segments": [
-        {
-          "street": "avenue Viger Ouest",
-          "from": "Square-Victoria",
-          "to": "Robert-Bourassa",
-          "impact": "Voie de circulation obstruée",
-          "sidewalk": "Barré",
-          "bike_path": "Aucun impact / non applicable",
-          "lines": [
-            [
-              [
-                -73.56315,
-                45.50194
-              ],
-              [
-                -73.56396,
-                45.50084
-              ],
-              [
-                -73.5644,
-                45.5004
-              ]
-            ],
-            [
-              [
-                -73.5644,
-                45.5004
-              ],
-              [
-                -73.56454,
-                45.50029
-              ]
-            ],
-            [
-              [
-                -73.56291,
-                45.50224
-              ],
-              [
-                -73.56315,
-                45.50194
-              ]
-            ]
-          ],
-          "located": "between"
-        }
-      ],
-      "start_date": "2026-11-28",
-      "end_date": "2026-11-29",
-      "status": "Permis émis",
-      "state": "active",
-      "street_closed": false,
-      "distance_m": 707
-    },
-    {
       "id": "6ae25b10d4f58c1f36a28239",
       "permit_id": "OCC-2610BQ24843371",
       "reason": "Construction/rénovation sans excavation",
@@ -7068,6 +6698,70 @@
       "state": "active",
       "street_closed": false,
       "distance_m": 722
+    },
+    {
+      "id": "6ae376322889b2709f0ca597",
+      "permit_id": "OCC-2610GE24790818",
+      "reason": "Entretien",
+      "zone": "Robert-Bourassa entre Monseigneur-Charbonneau et Cathcart",
+      "borough": "Ville-Marie",
+      "organization": "Hydro-Québec-Entrave courte durée",
+      "streets": [
+        "boulevard Robert-Bourassa"
+      ],
+      "segments": [
+        {
+          "street": "boulevard Robert-Bourassa",
+          "from": "Monseigneur-Charbonneau",
+          "to": "Cathcart",
+          "impact": "Rue barrée",
+          "sidewalk": "Barré",
+          "bike_path": "Aucun impact / non applicable",
+          "lines": [
+            [
+              [
+                -73.56826,
+                45.50231
+              ],
+              [
+                -73.56889,
+                45.50263
+              ],
+              [
+                -73.569,
+                45.50277
+              ]
+            ],
+            [
+              [
+                -73.56736,
+                45.502
+              ],
+              [
+                -73.569,
+                45.50277
+              ]
+            ],
+            [
+              [
+                -73.56785,
+                45.50209
+              ],
+              [
+                -73.56826,
+                45.50231
+              ]
+            ]
+          ],
+          "located": "between"
+        }
+      ],
+      "start_date": "2026-12-02",
+      "end_date": "2026-12-02",
+      "status": "Permis émis",
+      "state": "upcoming",
+      "street_closed": true,
+      "distance_m": 724
     },
     {
       "id": "6b083d83667abf5dcf11c584",
@@ -7411,7 +7105,7 @@
       "start_date": "2026-11-30",
       "end_date": "2026-11-30",
       "status": "Permis émis",
-      "state": "upcoming",
+      "state": "active",
       "street_closed": false,
       "distance_m": 753
     },
@@ -7471,7 +7165,7 @@
       "start_date": "2026-11-30",
       "end_date": "2026-12-04",
       "status": "Permis émis",
-      "state": "upcoming",
+      "state": "active",
       "street_closed": false,
       "distance_m": 754
     },
@@ -7707,7 +7401,7 @@
       "start_date": "2026-11-30",
       "end_date": "2026-12-04",
       "status": "Permis émis",
-      "state": "upcoming",
+      "state": "active",
       "street_closed": false,
       "distance_m": 773
     },
@@ -7767,69 +7461,9 @@
       "start_date": "2026-11-30",
       "end_date": "2026-12-06",
       "status": "Permis émis",
-      "state": "upcoming",
-      "street_closed": false,
-      "distance_m": 774
-    },
-    {
-      "id": "6aff05fd2889b2709f99760d",
-      "permit_id": "OCC-2611XB16112005",
-      "reason": "Construction/rénovation sans excavation",
-      "zone": "Saint-Jacques entre Gauvin et Robert-Bourassa",
-      "borough": "Ville-Marie",
-      "organization": "Maçonnerie Rainville et Frères",
-      "streets": [
-        "rue Saint-Jacques"
-      ],
-      "segments": [
-        {
-          "street": "rue Saint-Jacques",
-          "from": "Gauvin",
-          "to": "Robert-Bourassa",
-          "impact": "Voie de stationnement obstruée",
-          "sidewalk": "Aucun impact / non applicable",
-          "bike_path": "Aucun impact / non applicable",
-          "lines": [
-            [
-              [
-                -73.56096,
-                45.50072
-              ],
-              [
-                -73.56126,
-                45.50043
-              ]
-            ],
-            [
-              [
-                -73.56126,
-                45.50043
-              ],
-              [
-                -73.56253,
-                45.49913
-              ]
-            ],
-            [
-              [
-                -73.56253,
-                45.49913
-              ],
-              [
-                -73.56266,
-                45.49899
-              ]
-            ]
-          ],
-          "located": "between"
-        }
-      ],
-      "start_date": "2026-11-23",
-      "end_date": "2026-11-29",
-      "status": "Permis émis",
       "state": "active",
       "street_closed": false,
-      "distance_m": 778
+      "distance_m": 774
     },
     {
       "id": "6b0882402889b2709fc740c6",
@@ -7880,150 +7514,6 @@
       "state": "upcoming",
       "street_closed": false,
       "distance_m": 778
-    },
-    {
-      "id": "6b045ede667abf5dcffad7c8",
-      "permit_id": "OCC-2611JH19610534",
-      "reason": "Égouts et aqueducs - Excavation",
-      "zone": "Seigneurs entre Saint-Jacques et Coursol",
-      "borough": "Le Sud-Ouest",
-      "organization": "Roxboro Excavation Inc.",
-      "streets": [
-        "rue Quesnel",
-        "rue Saint-Jacques",
-        "rue des Seigneurs"
-      ],
-      "segments": [
-        {
-          "street": "rue Quesnel",
-          "from": "Seigneurs",
-          "to": "Chatham",
-          "impact": "Voie de circulation obstruée",
-          "sidewalk": "Barré",
-          "bike_path": "Aucun impact / non applicable",
-          "lines": [
-            [
-              [
-                -73.57298,
-                45.48958
-              ],
-              [
-                -73.57362,
-                45.48892
-              ]
-            ],
-            [
-              [
-                -73.57362,
-                45.48892
-              ],
-              [
-                -73.57432,
-                45.4882
-              ]
-            ]
-          ],
-          "located": "between"
-        },
-        {
-          "street": "rue des Seigneurs",
-          "from": "Saint-Jacques",
-          "to": "Coursol",
-          "impact": "Rue barrée",
-          "sidewalk": "Barré",
-          "bike_path": "Aucun impact / non applicable",
-          "lines": [
-            [
-              [
-                -73.571,
-                45.48864
-              ],
-              [
-                -73.5721,
-                45.48916
-              ]
-            ],
-            [
-              [
-                -73.5721,
-                45.48916
-              ],
-              [
-                -73.57298,
-                45.48958
-              ]
-            ],
-            [
-              [
-                -73.57298,
-                45.48958
-              ],
-              [
-                -73.5734,
-                45.48978
-              ]
-            ],
-            [
-              [
-                -73.5734,
-                45.48978
-              ],
-              [
-                -73.57413,
-                45.49013
-              ]
-            ]
-          ],
-          "located": "between"
-        },
-        {
-          "street": "rue Saint-Jacques",
-          "from": "Saint-Martin",
-          "to": "Chatham",
-          "impact": "Voie de stationnement et voie de circulation obstruées",
-          "sidewalk": "Obstrué (un passage piéton de 1,5 m est conservé)",
-          "bike_path": "Obstruée",
-          "lines": [
-            [
-              [
-                -73.57079,
-                45.49055
-              ],
-              [
-                -73.57147,
-                45.48983
-              ]
-            ],
-            [
-              [
-                -73.57147,
-                45.48983
-              ],
-              [
-                -73.5721,
-                45.48916
-              ]
-            ],
-            [
-              [
-                -73.5721,
-                45.48916
-              ],
-              [
-                -73.57274,
-                45.48848
-              ]
-            ]
-          ],
-          "located": "between"
-        }
-      ],
-      "start_date": "2026-11-23",
-      "end_date": "2026-11-29",
-      "status": "Permis émis",
-      "state": "active",
-      "street_closed": true,
-      "distance_m": 789
     },
     {
       "id": "6ae9e61e2889b2709f276953",
@@ -8241,7 +7731,7 @@
       "start_date": "2026-11-30",
       "end_date": "2027-06-04",
       "status": "Permis émis",
-      "state": "upcoming",
+      "state": "active",
       "street_closed": true,
       "distance_m": 795
     },
@@ -8521,7 +8011,7 @@
       "start_date": "2026-11-30",
       "end_date": "2026-11-30",
       "status": "Permis émis",
-      "state": "upcoming",
+      "state": "active",
       "street_closed": false,
       "distance_m": 817
     },
@@ -8571,7 +8061,7 @@
       "start_date": "2026-11-30",
       "end_date": "2026-12-01",
       "status": "Permis émis",
-      "state": "upcoming",
+      "state": "active",
       "street_closed": false,
       "distance_m": 830
     },
@@ -8621,7 +8111,7 @@
       "start_date": "2026-11-30",
       "end_date": "2026-11-30",
       "status": "Permis émis",
-      "state": "upcoming",
+      "state": "active",
       "street_closed": false,
       "distance_m": 832
     },
@@ -8826,6 +8316,76 @@
       "distance_m": 850
     },
     {
+      "id": "6afb67c1667abf5dcfd2c0e3",
+      "permit_id": "OCC-2611CG13725771",
+      "reason": "Entretien",
+      "zone": "Cathcart entre Square-Phillips et Square-Phillips",
+      "borough": "Ville-Marie",
+      "organization": "Énergir",
+      "streets": [
+        "rue Cathcart"
+      ],
+      "segments": [
+        {
+          "street": "rue Cathcart",
+          "from": "Square-Phillips",
+          "to": "Square-Phillips",
+          "impact": "Voie de circulation obstruée",
+          "sidewalk": "Obstrué (un passage piéton de 1,5 m est conservé)",
+          "bike_path": "Aucun impact / non applicable",
+          "lines": [
+            [
+              [
+                -73.56801,
+                45.50379
+              ],
+              [
+                -73.56842,
+                45.50338
+              ]
+            ],
+            [
+              [
+                -73.56842,
+                45.50338
+              ],
+              [
+                -73.569,
+                45.50277
+              ]
+            ],
+            [
+              [
+                -73.569,
+                45.50277
+              ],
+              [
+                -73.56925,
+                45.50248
+              ]
+            ],
+            [
+              [
+                -73.56925,
+                45.50248
+              ],
+              [
+                -73.56985,
+                45.50186
+              ]
+            ]
+          ],
+          "located": "near-point"
+        }
+      ],
+      "start_date": "2026-12-02",
+      "end_date": "2026-12-02",
+      "status": "Permis émis",
+      "state": "upcoming",
+      "street_closed": false,
+      "distance_m": 850
+    },
+    {
       "id": "6a95a2c18d88dc00127dd0ba",
       "permit_id": "OCC-2608EG26569970",
       "reason": "Construction/rénovation sans excavation",
@@ -9010,46 +8570,6 @@
       "state": "active",
       "street_closed": true,
       "distance_m": 857
-    },
-    {
-      "id": "6afcf03a667abf5dcfdf3c94",
-      "permit_id": "OCC-2611LW15298126",
-      "reason": "Déménagement",
-      "zone": "Peel entre Wellington et Ottawa",
-      "borough": "Le Sud-Ouest",
-      "organization": null,
-      "streets": [
-        "rue Peel"
-      ],
-      "segments": [
-        {
-          "street": "rue Peel",
-          "from": "Wellington",
-          "to": "Ottawa",
-          "impact": "Aucun impact / non applicable",
-          "sidewalk": "Obstrué (un passage piéton de 1,5 m est conservé)",
-          "bike_path": "Barrée",
-          "lines": [
-            [
-              [
-                -73.55744,
-                45.4933
-              ],
-              [
-                -73.55939,
-                45.49404
-              ]
-            ]
-          ],
-          "located": "between"
-        }
-      ],
-      "start_date": "2026-11-29",
-      "end_date": "2026-11-29",
-      "status": "Permis émis",
-      "state": "active",
-      "street_closed": false,
-      "distance_m": 870
     },
     {
       "id": "6ad8dcb72889b2709fd05466",
@@ -9371,7 +8891,7 @@
       "start_date": "2026-11-30",
       "end_date": "2026-12-11",
       "status": "Permis émis",
-      "state": "upcoming",
+      "state": "active",
       "street_closed": false,
       "distance_m": 897
     },
@@ -9521,7 +9041,7 @@
       "start_date": "2026-11-30",
       "end_date": "2026-11-30",
       "status": "Permis émis",
-      "state": "upcoming",
+      "state": "active",
       "street_closed": false,
       "distance_m": 903
     },
@@ -9948,7 +9468,7 @@
       "start_date": "2026-11-30",
       "end_date": "2026-12-04",
       "status": "Permis émis",
-      "state": "upcoming",
+      "state": "active",
       "street_closed": true,
       "distance_m": 963
     },
@@ -10012,7 +9532,7 @@
       "start_date": "2026-11-30",
       "end_date": "2026-11-30",
       "status": "Permis émis",
-      "state": "upcoming",
+      "state": "active",
       "street_closed": false,
       "distance_m": 963
     },
