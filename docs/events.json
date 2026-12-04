@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-03T12:15:49.701998+00:00",
+  "generated": "2026-12-04T18:41:04.799807+00:00",
   "venue": "Bell Centre",
   "events": [
     {
@@ -571,6 +571,26 @@
       "status": "onsale",
       "segment": "Music",
       "url": "https://www.ticketmaster.ca/the-neighbourhood-wourld-tour-ii-montreal-quebec-04-27-2027/event/3100655A98812ADA"
+    },
+    {
+      "id": "1AsZkpdGkdhZBvJ",
+      "name": "FIVB 2027 Women's Volleyball World Cup - All-Session",
+      "localDate": "2027-08-20",
+      "localTime": null,
+      "dateTimeUTC": null,
+      "status": "offsale",
+      "segment": "Sports",
+      "url": "https://am.ticketmaster.com/evenko/fr-ca/wvwc27-montreal"
+    },
+    {
+      "id": "1AsZk4zGkeI04Md",
+      "name": "Matchbox Twenty - 30",
+      "localDate": "2027-10-08",
+      "localTime": "19:30:00",
+      "dateTimeUTC": "2027-10-08T23:30:00Z",
+      "status": "offsale",
+      "segment": "Music",
+      "url": "https://www.ticketmaster.ca/matchbox-twenty-30-montreal-quebec-10-08-2027/event/31006578A8915DC3"
     },
     {
       "id": "1AsZk4KGkd44zbE",
