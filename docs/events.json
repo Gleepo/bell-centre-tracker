@@ -1,17 +1,7 @@
 {
-  "generated": "2026-12-06T18:30:07.708128+00:00",
+  "generated": "2026-12-07T23:33:13.545213+00:00",
   "venue": "Bell Centre",
   "events": [
-    {
-      "id": "17G8v0G62l1BFrg",
-      "name": "Montreal Canadiens vs. Ottawa Senators",
-      "localDate": "2026-12-06",
-      "localTime": "19:00:00",
-      "dateTimeUTC": "2026-12-07T00:00:00Z",
-      "status": "onsale",
-      "segment": "Sports",
-      "url": "https://www.ticketmaster.ca/montreal-canadiens-vs-ottawa-senators-montreal-quebec-12-06-2026/event/310064FACAE887B5"
-    },
     {
       "id": "17G8v0G62l1DFLd",
       "name": "Montreal Canadiens vs. Vegas Golden Knights",
@@ -391,6 +381,16 @@
       "status": "onsale",
       "segment": "Music",
       "url": "https://www.ticketmaster.ca/feid-ferxxo-the-green-star-tour-montreal-quebec-03-13-2027/event/3100655EE403C5D4"
+    },
+    {
+      "id": "1asZkpe_oFfZe5G",
+      "name": "WWE Monday Night RAW",
+      "localDate": "2027-03-15",
+      "localTime": "19:30:00",
+      "dateTimeUTC": "2027-03-15T23:30:00Z",
+      "status": "offsale",
+      "segment": "Sports",
+      "url": "https://www.ticketmaster.ca/wwe-monday-night-raw-montreal-quebec-03-15-2027/event/31006582651214AB"
     },
     {
       "id": "17G8v0G62l1rbQG",
