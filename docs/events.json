@@ -1,17 +1,7 @@
 {
-  "generated": "2026-12-11T03:00:19.952587+00:00",
+  "generated": "2026-12-12T03:00:24.358533+00:00",
   "venue": "Bell Centre",
   "events": [
-    {
-      "id": "17G8v0G62l1HbLG",
-      "name": "Montreal Canadiens vs. Anaheim Ducks",
-      "localDate": "2026-12-10",
-      "localTime": "19:00:00",
-      "dateTimeUTC": "2026-12-11T00:00:00Z",
-      "status": "offsale",
-      "segment": "Sports",
-      "url": "https://www.ticketmaster.ca/montreal-canadiens-vs-anaheim-ducks-montreal-quebec-12-10-2026/event/310064FACAF187CC"
-    },
     {
       "id": "1Ad7Z_dGkcLbvF3",
       "name": "ANDREA BOCELLI \"Romanza - 30th Anniversary World Tour\"",
@@ -408,7 +398,7 @@
       "localDate": "2027-03-15",
       "localTime": "19:30:00",
       "dateTimeUTC": "2027-03-15T23:30:00Z",
-      "status": "offsale",
+      "status": "onsale",
       "segment": "Sports",
       "url": "https://www.ticketmaster.ca/wwe-monday-night-raw-montreal-quebec-03-15-2027/event/31006582651214AB"
     },
@@ -598,7 +588,7 @@
       "localDate": "2027-10-08",
       "localTime": "19:30:00",
       "dateTimeUTC": "2027-10-08T23:30:00Z",
-      "status": "offsale",
+      "status": "onsale",
       "segment": "Music",
       "url": "https://www.ticketmaster.ca/matchbox-twenty-30-montreal-quebec-10-08-2027/event/31006578A8915DC3"
     },
