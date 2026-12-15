@@ -1,27 +1,7 @@
 {
-  "generated": "2026-12-14T01:32:33.451772+00:00",
+  "generated": "2026-12-15T07:17:35.173333+00:00",
   "venue": "Bell Centre",
   "events": [
-    {
-      "id": "1Ad7Z_dGkcLbvF3",
-      "name": "ANDREA BOCELLI \"Romanza - 30th Anniversary World Tour\"",
-      "localDate": "2026-12-13",
-      "localTime": "20:00:00",
-      "dateTimeUTC": "2026-12-14T01:00:00Z",
-      "status": "offsale",
-      "segment": "Music",
-      "url": "https://www.ticketmaster.ca/andrea-bocelli-romanza-30th-anniversary-world-montreal-quebec-12-13-2026/event/3100643B5F601212"
-    },
-    {
-      "id": "17G8v0G62l1WbLj",
-      "name": "Montreal Canadiens vs. Edmonton Oilers",
-      "localDate": "2026-12-14",
-      "localTime": "19:30:00",
-      "dateTimeUTC": "2026-12-15T00:30:00Z",
-      "status": "onsale",
-      "segment": "Sports",
-      "url": "https://www.ticketmaster.ca/montreal-canadiens-vs-edmonton-oilers-montreal-quebec-12-14-2026/event/310064FACAF587DC"
-    },
     {
       "id": "1AsZkpdGke-OAMP",
       "name": "Visite Découverte Du Centre Bell - Bell Centre Discovery Tour",
@@ -571,6 +551,26 @@
       "status": "onsale",
       "segment": "Music",
       "url": "https://www.ticketmaster.ca/the-neighbourhood-wourld-tour-ii-montreal-quebec-04-27-2027/event/3100655A98812ADA"
+    },
+    {
+      "id": "1ad7Z_bqMuvZd56k",
+      "name": "Cross-Canada Series: Toronto Tempo v Minnesota Lynx",
+      "localDate": "2027-07-23",
+      "localTime": "19:30:00",
+      "dateTimeUTC": "2027-07-23T23:30:00Z",
+      "status": "offsale",
+      "segment": "Sports",
+      "url": "https://www.ticketmaster.ca/crosscanada-series-toronto-tempo-v-minnesota-montreal-quebec-07-23-2027/event/3100658777341A65"
+    },
+    {
+      "id": "1ad7Z_bqMCoZd56C",
+      "name": "Cross-Canada Series: Toronto Tempo v New York Liberty",
+      "localDate": "2027-07-25",
+      "localTime": "15:00:00",
+      "dateTimeUTC": "2027-07-25T19:00:00Z",
+      "status": "offsale",
+      "segment": "Sports",
+      "url": "https://www.ticketmaster.ca/crosscanada-series-toronto-tempo-v-new-montreal-quebec-07-25-2027/event/3100658777391A6D"
     },
     {
       "id": "1AsZkpdGkdhZBvJ",
