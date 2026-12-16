@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-15T07:17:35.173333+00:00",
+  "generated": "2026-12-16T04:38:42.735325+00:00",
   "venue": "Bell Centre",
   "events": [
     {
@@ -631,6 +631,16 @@
       "status": "onsale",
       "segment": "Music",
       "url": "https://www.ticketmaster.ca/charlotte-cardin-midnight-mon-amour-tour-montreal-quebec-10-25-2027/event/3100655CE48399F5"
+    },
+    {
+      "id": "1AsZk4MGkeMrk7b",
+      "name": "Tiakola",
+      "localDate": "2027-11-26",
+      "localTime": "20:00:00",
+      "dateTimeUTC": "2027-11-27T01:00:00Z",
+      "status": "offsale",
+      "segment": "Music",
+      "url": "https://www.ticketmaster.ca/tiakola-montreal-quebec-11-26-2027/event/31006577B7786118"
     },
     {
       "id": "1Ad7Z_3GkmxM9Qv",
