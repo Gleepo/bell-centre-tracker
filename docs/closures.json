@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T19:45:56.780219+00:00",
+  "generated": "2026-12-17T16:15:47.992086+00:00",
   "source": "Ville de Montréal — Entraves et travaux en cours",
   "source_url": "https://donnees.montreal.ca/dataset/667342f7-f667-4c3c-9837-65e81312cd8d",
   "attribution": "Données: Ville de Montréal",
@@ -12,11 +12,11 @@
   "radius_m": 1000,
   "horizon_days": 14,
   "counts": {
-    "scanned": 1452,
-    "in_radius": 153,
-    "reported": 138,
-    "active": 132,
-    "upcoming": 6
+    "scanned": 1387,
+    "in_radius": 144,
+    "reported": 126,
+    "active": 122,
+    "upcoming": 4
   },
   "closures": [
     {
@@ -552,76 +552,6 @@
       "distance_m": 251
     },
     {
-      "id": "6b19a196ac13d1aee439e4e2",
-      "permit_id": "OCC-2612WU09159959",
-      "reason": "Entretien",
-      "zone": "René-Lévesque entre Montagne et Crescent",
-      "borough": "Ville-Marie",
-      "organization": "BSF Lavage De Vitres Inc",
-      "streets": [
-        "boulevard René-Lévesque Ouest"
-      ],
-      "segments": [
-        {
-          "street": "boulevard René-Lévesque Ouest",
-          "from": "Montagne",
-          "to": "Crescent",
-          "impact": "Voie de stationnement obstruée",
-          "sidewalk": "Obstrué (un passage piéton de 1,5 m est conservé)",
-          "bike_path": "Aucun impact / non applicable",
-          "lines": [
-            [
-              [
-                -73.57169,
-                45.49738
-              ],
-              [
-                -73.57241,
-                45.49662
-              ]
-            ],
-            [
-              [
-                -73.57241,
-                45.49662
-              ],
-              [
-                -73.57313,
-                45.49588
-              ]
-            ],
-            [
-              [
-                -73.57155,
-                45.49732
-              ],
-              [
-                -73.57226,
-                45.49656
-              ]
-            ],
-            [
-              [
-                -73.57226,
-                45.49656
-              ],
-              [
-                -73.57306,
-                45.49575
-              ]
-            ]
-          ],
-          "located": "between"
-        }
-      ],
-      "start_date": "2026-12-16",
-      "end_date": "2026-12-16",
-      "status": "Permis émis",
-      "state": "active",
-      "street_closed": false,
-      "distance_m": 268
-    },
-    {
       "id": "6ae39073d4f58c1f36abc306",
       "permit_id": "OCC-2610GU24857826",
       "reason": "Égouts et aqueducs - Réhabilitation",
@@ -846,66 +776,6 @@
       "distance_m": 281
     },
     {
-      "id": "6b19a4efac13d1aee43a138a",
-      "permit_id": "OCC-2612RU09161189",
-      "reason": "Entretien",
-      "zone": "Montagne entre René-Lévesque et Sainte-Catherine",
-      "borough": "Ville-Marie",
-      "organization": "BSF Lavage De Vitres Inc",
-      "streets": [
-        "rue de la Montagne"
-      ],
-      "segments": [
-        {
-          "street": "rue de la Montagne",
-          "from": "René-Lévesque",
-          "to": "Sainte-Catherine",
-          "impact": "Voie de stationnement obstruée",
-          "sidewalk": "Obstrué (un passage piéton de 1,5 m est conservé)",
-          "bike_path": "Aucun impact / non applicable",
-          "lines": [
-            [
-              [
-                -73.57087,
-                45.4959
-              ],
-              [
-                -73.57226,
-                45.49656
-              ]
-            ],
-            [
-              [
-                -73.57241,
-                45.49662
-              ],
-              [
-                -73.57503,
-                45.49788
-              ]
-            ],
-            [
-              [
-                -73.57226,
-                45.49656
-              ],
-              [
-                -73.57241,
-                45.49662
-              ]
-            ]
-          ],
-          "located": "between"
-        }
-      ],
-      "start_date": "2026-12-16",
-      "end_date": "2026-12-16",
-      "status": "Permis émis",
-      "state": "active",
-      "street_closed": false,
-      "distance_m": 285
-    },
-    {
       "id": "6aba674ca0500b0013f5d06f",
       "permit_id": "OCC-2609TW24652402",
       "reason": "Construction/rénovation sans excavation",
@@ -1004,46 +874,6 @@
       "state": "active",
       "street_closed": false,
       "distance_m": 294
-    },
-    {
-      "id": "6ac5021a009c7f001339bb77",
-      "permit_id": "OCC-2610GP04852719",
-      "reason": "Construction/rénovation sans excavation",
-      "zone": "Bonaventure entre Lucien-L'Allier et Versailles",
-      "borough": "Ville-Marie",
-      "organization": "T3P CONSTRUCTION INC.",
-      "streets": [
-        "rue Bonaventure"
-      ],
-      "segments": [
-        {
-          "street": "rue Bonaventure",
-          "from": "Lucien-L'Allier",
-          "to": "Versailles",
-          "impact": "Voie de circulation obstruée",
-          "sidewalk": "Aucun impact / non applicable",
-          "bike_path": "Aucun impact / non applicable",
-          "lines": [
-            [
-              [
-                -73.56852,
-                45.4935
-              ],
-              [
-                -73.56907,
-                45.49294
-              ]
-            ]
-          ],
-          "located": "between"
-        }
-      ],
-      "start_date": "2026-08-31",
-      "end_date": "2027-04-30",
-      "status": "Permis émis",
-      "state": "active",
-      "street_closed": false,
-      "distance_m": 295
     },
     {
       "id": "6af762b3667abf5dcfc8da77",
@@ -2696,8 +2526,8 @@
       "distance_m": 438
     },
     {
-      "id": "6929b126df5da80012878385",
-      "permit_id": "OCC-2511MS23912281",
+      "id": "6b21af9aac13d1aee45ad669",
+      "permit_id": "OCC-2612OD13419339",
       "reason": "Construction/rénovation avec excavation",
       "zone": "Metcalfe entre René-Lévesque et Sainte-Catherine",
       "borough": "Ville-Marie",
@@ -2799,7 +2629,7 @@
         }
       ],
       "start_date": "2025-12-01",
-      "end_date": "2026-12-31",
+      "end_date": "2027-04-01",
       "status": "Permis émis",
       "state": "active",
       "street_closed": false,
@@ -3128,56 +2958,6 @@
       "state": "active",
       "street_closed": true,
       "distance_m": 478
-    },
-    {
-      "id": "6b19832bac13d1aee438af57",
-      "permit_id": "OCC-2612CA09105569",
-      "reason": "Entretien",
-      "zone": "Peel entre Square-Dorchester et Sainte-Catherine",
-      "borough": "Ville-Marie",
-      "organization": "Hydro-Québec-Entrave courte durée",
-      "streets": [
-        "rue Peel"
-      ],
-      "segments": [
-        {
-          "street": "rue Peel",
-          "from": "Square-Dorchester",
-          "to": "Sainte-Catherine",
-          "impact": "Voie de stationnement et voie de circulation obstruées",
-          "sidewalk": "Obstrué (un passage piéton de 1,5 m est conservé)",
-          "bike_path": "Aucun impact / non applicable",
-          "lines": [
-            [
-              [
-                -73.57208,
-                45.49963
-              ],
-              [
-                -73.5729,
-                45.50002
-              ]
-            ],
-            [
-              [
-                -73.5729,
-                45.50002
-              ],
-              [
-                -73.57338,
-                45.50024
-              ]
-            ]
-          ],
-          "located": "between"
-        }
-      ],
-      "start_date": "2026-12-16",
-      "end_date": "2026-12-16",
-      "status": "Permis émis",
-      "state": "active",
-      "street_closed": false,
-      "distance_m": 493
     },
     {
       "id": "6b19ac27ac13d1aee43a65bc",
@@ -4018,6 +3798,66 @@
       "state": "active",
       "street_closed": false,
       "distance_m": 566
+    },
+    {
+      "id": "6b083468667abf5dcf11691c",
+      "permit_id": "OCC-2611PB25519394",
+      "reason": "Construction/rénovation sans excavation",
+      "zone": "Mansfield entre René-Lévesque et Sainte-Catherine",
+      "borough": "Ville-Marie",
+      "organization": "Magil Construction est du Canada inc.",
+      "streets": [
+        "rue Mansfield"
+      ],
+      "segments": [
+        {
+          "street": "rue Mansfield",
+          "from": "René-Lévesque",
+          "to": "Sainte-Catherine",
+          "impact": "Voie de stationnement obstruée",
+          "sidewalk": "Obstrué (un passage piéton de 1,5 m est conservé)",
+          "bike_path": "Aucun impact / non applicable",
+          "lines": [
+            [
+              [
+                -73.5691,
+                45.50014
+              ],
+              [
+                -73.57076,
+                45.50095
+              ]
+            ],
+            [
+              [
+                -73.57076,
+                45.50095
+              ],
+              [
+                -73.5716,
+                45.50134
+              ]
+            ],
+            [
+              [
+                -73.56897,
+                45.50007
+              ],
+              [
+                -73.5691,
+                45.50014
+              ]
+            ]
+          ],
+          "located": "between"
+        }
+      ],
+      "start_date": "2026-12-19",
+      "end_date": "2027-01-29",
+      "status": "Permis émis",
+      "state": "upcoming",
+      "street_closed": false,
+      "distance_m": 567
     },
     {
       "id": "6aedfba7d4f58c1f36dca3bd",
@@ -4870,22 +4710,6 @@
       "distance_m": 630
     },
     {
-      "id": "6afcdc112889b2709f90fe61",
-      "permit_id": "OCC-2611MP16066607",
-      "reason": "Entretien",
-      "zone": "Ruelle",
-      "borough": "Ville-Marie",
-      "organization": "Groupe Lessard",
-      "streets": [],
-      "segments": [],
-      "start_date": "2026-12-16",
-      "end_date": "2026-12-16",
-      "status": "Permis émis",
-      "state": "active",
-      "street_closed": false,
-      "distance_m": 638
-    },
-    {
       "id": "6aecbc502889b2709f3f0a05",
       "permit_id": "OCC-2611NQ04205815",
       "reason": "Construction/rénovation sans excavation",
@@ -4900,108 +4724,6 @@
       "state": "active",
       "street_closed": false,
       "distance_m": 652
-    },
-    {
-      "id": "6b16f5f92889b2709ffa6769",
-      "permit_id": "OCC-2612TF08326382",
-      "reason": "Entretien",
-      "zone": "Saint-Antoine entre Richmond et Seigneurs",
-      "borough": "Le Sud-Ouest",
-      "organization": "Hydro-Québec-Entrave courte durée",
-      "streets": [
-        "rue Saint-Antoine Ouest",
-        "rue Saint-Martin"
-      ],
-      "segments": [
-        {
-          "street": "rue Saint-Antoine Ouest",
-          "from": "Richmond",
-          "to": "Seigneurs",
-          "impact": "Voie de stationnement et voie de circulation obstruées",
-          "sidewalk": "Barré",
-          "bike_path": "Aucun impact / non applicable",
-          "lines": [
-            [
-              [
-                -73.57304,
-                45.49193
-              ],
-              [
-                -73.57345,
-                45.4916
-              ]
-            ],
-            [
-              [
-                -73.57345,
-                45.4916
-              ],
-              [
-                -73.57408,
-                45.49109
-              ]
-            ],
-            [
-              [
-                -73.57408,
-                45.49109
-              ],
-              [
-                -73.57484,
-                45.49049
-              ]
-            ],
-            [
-              [
-                -73.57484,
-                45.49049
-              ],
-              [
-                -73.57563,
-                45.48987
-              ]
-            ]
-          ],
-          "located": "between"
-        },
-        {
-          "street": "rue Saint-Martin",
-          "from": "Coursol",
-          "to": "Saint-Antoine",
-          "impact": "Voie de stationnement et voie de circulation obstruées",
-          "sidewalk": "Barré",
-          "bike_path": "Obstruée",
-          "lines": [
-            [
-              [
-                -73.57341,
-                45.49077
-              ],
-              [
-                -73.57408,
-                45.49109
-              ]
-            ],
-            [
-              [
-                -73.57324,
-                45.49068
-              ],
-              [
-                -73.57341,
-                45.49077
-              ]
-            ]
-          ],
-          "located": "between"
-        }
-      ],
-      "start_date": "2026-12-17",
-      "end_date": "2026-12-17",
-      "status": "Permis émis",
-      "state": "upcoming",
-      "street_closed": false,
-      "distance_m": 657
     },
     {
       "id": "6b1826fc8fbe0003e4376420",
@@ -5221,7 +4943,7 @@
       "start_date": "2026-12-17",
       "end_date": "2026-12-18",
       "status": "Permis émis",
-      "state": "upcoming",
+      "state": "active",
       "street_closed": false,
       "distance_m": 668
     },
@@ -5274,6 +4996,104 @@
       "state": "active",
       "street_closed": false,
       "distance_m": 669
+    },
+    {
+      "id": "6b229645ac13d1aee45bdaaa",
+      "permit_id": "OCC-2612QP13516495",
+      "reason": "Entretien",
+      "zone": "McGill College entre Sainte-Catherine et De Maisonneuve",
+      "borough": "Ville-Marie",
+      "organization": "Les Entreprise JSDR Inc.",
+      "streets": [
+        "avenue McGill College"
+      ],
+      "segments": [
+        {
+          "street": "avenue McGill College",
+          "from": "Sainte-Catherine",
+          "to": "De Maisonneuve",
+          "impact": "Aucun impact / non applicable",
+          "sidewalk": "Obstrué (un passage piéton de 1,5 m est conservé)",
+          "bike_path": "Aucun impact / non applicable",
+          "lines": [
+            [
+              [
+                -73.57021,
+                45.50151
+              ],
+              [
+                -73.57034,
+                45.50151
+              ],
+              [
+                -73.57108,
+                45.50187
+              ]
+            ],
+            [
+              [
+                -73.57217,
+                45.50252
+              ],
+              [
+                -73.57281,
+                45.50283
+              ]
+            ],
+            [
+              [
+                -73.57021,
+                45.50151
+              ],
+              [
+                -73.57027,
+                45.50159
+              ],
+              [
+                -73.57101,
+                45.50195
+              ]
+            ],
+            [
+              [
+                -73.57225,
+                45.50244
+              ],
+              [
+                -73.57289,
+                45.50275
+              ]
+            ],
+            [
+              [
+                -73.57108,
+                45.50187
+              ],
+              [
+                -73.57225,
+                45.50244
+              ]
+            ],
+            [
+              [
+                -73.57101,
+                45.50195
+              ],
+              [
+                -73.57217,
+                45.50252
+              ]
+            ]
+          ],
+          "located": "between"
+        }
+      ],
+      "start_date": "2026-12-16",
+      "end_date": "2027-01-04",
+      "status": "Permis émis",
+      "state": "active",
+      "street_closed": false,
+      "distance_m": 698
     },
     {
       "id": "6ae39ad12889b2709f0edd23",
@@ -5438,66 +5258,6 @@
       "state": "active",
       "street_closed": true,
       "distance_m": 702
-    },
-    {
-      "id": "6b1aaad38fbe0003e44465f6",
-      "permit_id": "OCC-2612PL08318253",
-      "reason": "AS-2 Réseau aérosouterrain existant",
-      "zone": "Saint-Antoine entre Saint-Martin et Seigneurs",
-      "borough": "Le Sud-Ouest",
-      "organization": "Bell Canada",
-      "streets": [
-        "rue Saint-Antoine Ouest"
-      ],
-      "segments": [
-        {
-          "street": "rue Saint-Antoine Ouest",
-          "from": "Saint-Martin",
-          "to": "Seigneurs",
-          "impact": "Voie de circulation obstruée",
-          "sidewalk": "Aucun impact / non applicable",
-          "bike_path": "Aucun impact / non applicable",
-          "lines": [
-            [
-              [
-                -73.57345,
-                45.4916
-              ],
-              [
-                -73.57408,
-                45.49109
-              ]
-            ],
-            [
-              [
-                -73.57408,
-                45.49109
-              ],
-              [
-                -73.57484,
-                45.49049
-              ]
-            ],
-            [
-              [
-                -73.57484,
-                45.49049
-              ],
-              [
-                -73.57563,
-                45.48987
-              ]
-            ]
-          ],
-          "located": "between"
-        }
-      ],
-      "start_date": "2026-12-14",
-      "end_date": "2026-12-16",
-      "status": "Permis émis",
-      "state": "active",
-      "street_closed": false,
-      "distance_m": 706
     },
     {
       "id": "6aee08262889b2709f48e404",
@@ -5760,6 +5520,90 @@
       "state": "active",
       "street_closed": false,
       "distance_m": 722
+    },
+    {
+      "id": "6b21866d8fbe0003e45965b7",
+      "permit_id": "OCC-2612VG13647294",
+      "reason": "Construction/rénovation sans excavation",
+      "zone": "Palace entre Cathcart et Cathcart",
+      "borough": "Ville-Marie",
+      "organization": "Groupe Art inc",
+      "streets": [
+        "ruelle Palace"
+      ],
+      "segments": [
+        {
+          "street": "ruelle Palace",
+          "from": "Cathcart",
+          "to": "Cathcart",
+          "impact": "Voie de stationnement obstruée",
+          "sidewalk": "Aucun impact / non applicable",
+          "bike_path": "Aucun impact / non applicable",
+          "lines": [
+            [
+              [
+                -73.56925,
+                45.50248
+              ],
+              [
+                -73.56967,
+                45.50268
+              ]
+            ],
+            [
+              [
+                -73.56938,
+                45.50297
+              ],
+              [
+                -73.56967,
+                45.50268
+              ]
+            ],
+            [
+              [
+                -73.56967,
+                45.50268
+              ],
+              [
+                -73.56989,
+                45.50246
+              ]
+            ],
+            [
+              [
+                -73.56989,
+                45.50246
+              ],
+              [
+                -73.56996,
+                45.50238
+              ]
+            ],
+            [
+              [
+                -73.56996,
+                45.50238
+              ],
+              [
+                -73.57024,
+                45.50205
+              ],
+              [
+                -73.56985,
+                45.50186
+              ]
+            ]
+          ],
+          "located": "near-point"
+        }
+      ],
+      "start_date": "2026-12-17",
+      "end_date": "2026-12-23",
+      "status": "Permis émis",
+      "state": "active",
+      "street_closed": false,
+      "distance_m": 729
     },
     {
       "id": "6b12edb52889b2709ff26f47",
@@ -6148,46 +5992,18 @@
       "distance_m": 756
     },
     {
-      "id": "6b194b958fbe0003e43dc52d",
-      "permit_id": "OCC-2612GV07488251",
-      "reason": "Entretien",
-      "zone": "Joseph-Manseau entre Saint-Mathieu et René-Lévesque",
+      "id": "6b21628a8fbe0003e4580a0a",
+      "permit_id": "OCC-2612BN13444347",
+      "reason": "Construction/rénovation sans excavation",
+      "zone": "Ruelle",
       "borough": "Ville-Marie",
-      "organization": "Hydro-Québec-Entrave courte durée",
-      "streets": [
-        "rue Joseph-Manseau"
-      ],
-      "segments": [
-        {
-          "street": "rue Joseph-Manseau",
-          "from": "Saint-Mathieu",
-          "to": "René-Lévesque",
-          "impact": "Voie de stationnement et voie de circulation obstruées",
-          "sidewalk": "Barré",
-          "bike_path": "Aucun impact / non applicable",
-          "lines": [
-            [
-              [
-                -73.57562,
-                45.49176
-              ],
-              [
-                -73.57607,
-                45.49132
-              ],
-              [
-                -73.57692,
-                45.49171
-              ]
-            ]
-          ],
-          "located": "near-point"
-        }
-      ],
-      "start_date": "2026-12-16",
-      "end_date": "2026-12-16",
+      "organization": "Edyfic Construction",
+      "streets": [],
+      "segments": [],
+      "start_date": "2026-12-19",
+      "end_date": "2027-01-29",
       "status": "Permis émis",
-      "state": "active",
+      "state": "upcoming",
       "street_closed": false,
       "distance_m": 757
     },
@@ -6230,56 +6046,6 @@
       "state": "active",
       "street_closed": false,
       "distance_m": 761
-    },
-    {
-      "id": "6b1c56f78fbe0003e44d4a88",
-      "permit_id": "OCC-2612RZ11726066",
-      "reason": "Construction/rénovation sans excavation",
-      "zone": "Metcalfe entre De Maisonneuve et Sherbrooke",
-      "borough": "Ville-Marie",
-      "organization": "C3G Construction Inc",
-      "streets": [
-        "rue Metcalfe"
-      ],
-      "segments": [
-        {
-          "street": "rue Metcalfe",
-          "from": "De Maisonneuve",
-          "to": "Sherbrooke",
-          "impact": "Voie de stationnement obstruée",
-          "sidewalk": "Aucun impact / non applicable",
-          "bike_path": "Aucun impact / non applicable",
-          "lines": [
-            [
-              [
-                -73.57268,
-                45.50095
-              ],
-              [
-                -73.57402,
-                45.5016
-              ]
-            ],
-            [
-              [
-                -73.57402,
-                45.5016
-              ],
-              [
-                -73.57589,
-                45.5025
-              ]
-            ]
-          ],
-          "located": "between"
-        }
-      ],
-      "start_date": "2026-12-16",
-      "end_date": "2026-12-16",
-      "status": "Permis émis",
-      "state": "active",
-      "street_closed": false,
-      "distance_m": 763
     },
     {
       "id": "6ae9dfe32889b2709f2721ef",
@@ -6456,56 +6222,6 @@
       "state": "active",
       "street_closed": false,
       "distance_m": 773
-    },
-    {
-      "id": "6b2012aaac13d1aee45306a0",
-      "permit_id": "OCC-2612YI11810753",
-      "reason": "Construction/rénovation sans excavation",
-      "zone": "Peel entre De Maisonneuve et Sherbrooke",
-      "borough": "Ville-Marie",
-      "organization": "Edyfic Construction",
-      "streets": [
-        "rue Peel"
-      ],
-      "segments": [
-        {
-          "street": "rue Peel",
-          "from": "De Maisonneuve",
-          "to": "Sherbrooke",
-          "impact": "Voie de stationnement et voie de circulation obstruées",
-          "sidewalk": "Barré",
-          "bike_path": "Aucun impact / non applicable",
-          "lines": [
-            [
-              [
-                -73.57338,
-                45.50024
-              ],
-              [
-                -73.57473,
-                45.50089
-              ]
-            ],
-            [
-              [
-                -73.57473,
-                45.50089
-              ],
-              [
-                -73.57657,
-                45.50183
-              ]
-            ]
-          ],
-          "located": "between"
-        }
-      ],
-      "start_date": "2026-12-16",
-      "end_date": "2026-12-16",
-      "status": "Permis émis",
-      "state": "active",
-      "street_closed": false,
-      "distance_m": 778
     },
     {
       "id": "6b198114ac13d1aee438929e",
@@ -6690,138 +6406,8 @@
       "distance_m": 784
     },
     {
-      "id": "6b216bc28fbe0003e458899b",
-      "permit_id": "OCC-2612DC12692105",
-      "reason": "Construction/rénovation sans excavation",
-      "zone": "Ottawa entre Peel et Montagne",
-      "borough": "Le Sud-Ouest",
-      "organization": "Les Entreprises Michaudville",
-      "streets": [
-        "rue Ottawa"
-      ],
-      "segments": [
-        {
-          "street": "rue Ottawa",
-          "from": "Peel",
-          "to": "Montagne",
-          "impact": "Rue barrée",
-          "sidewalk": "Obstrué (un passage piéton de 1,5 m est conservé)",
-          "bike_path": "Obstruée",
-          "lines": [
-            [
-              [
-                -73.55893,
-                45.49465
-              ],
-              [
-                -73.55939,
-                45.49404
-              ]
-            ],
-            [
-              [
-                -73.55939,
-                45.49404
-              ],
-              [
-                -73.55978,
-                45.49353
-              ]
-            ],
-            [
-              [
-                -73.55978,
-                45.49353
-              ],
-              [
-                -73.56023,
-                45.49298
-              ]
-            ],
-            [
-              [
-                -73.56023,
-                45.49298
-              ],
-              [
-                -73.56065,
-                45.49243
-              ]
-            ],
-            [
-              [
-                -73.56065,
-                45.49243
-              ],
-              [
-                -73.56093,
-                45.49205
-              ]
-            ]
-          ],
-          "located": "between"
-        }
-      ],
-      "start_date": "2026-12-14",
-      "end_date": "2026-12-16",
-      "status": "Permis émis",
-      "state": "active",
-      "street_closed": true,
-      "distance_m": 785
-    },
-    {
-      "id": "6b1c22e98fbe0003e44b59fe",
-      "permit_id": "OCC-2612RV11709764",
-      "reason": "Toiture - Rénovation",
-      "zone": "Saint-Mathieu entre Tupper et Sainte-Catherine",
-      "borough": "Ville-Marie",
-      "organization": "Toitures Impex Inc.",
-      "streets": [
-        "rue Saint-Mathieu"
-      ],
-      "segments": [
-        {
-          "street": "rue Saint-Mathieu",
-          "from": "Tupper",
-          "to": "Sainte-Catherine",
-          "impact": "Voie de stationnement et voie de circulation obstruées",
-          "sidewalk": "Barré",
-          "bike_path": "Aucun impact / non applicable",
-          "lines": [
-            [
-              [
-                -73.57769,
-                45.49292
-              ],
-              [
-                -73.57837,
-                45.49331
-              ]
-            ],
-            [
-              [
-                -73.57837,
-                45.49331
-              ],
-              [
-                -73.57925,
-                45.49382
-              ]
-            ]
-          ],
-          "located": "between"
-        }
-      ],
-      "start_date": "2026-12-15",
-      "end_date": "2026-12-16",
-      "status": "Permis émis",
-      "state": "active",
-      "street_closed": false,
-      "distance_m": 785
-    },
-    {
-      "id": "6ae9e61e2889b2709f276953",
-      "permit_id": "OCC-2611QD04024700",
+      "id": "6b2160a28fbe0003e457ebad",
+      "permit_id": "OCC-2612NL13433528",
       "reason": "Construction/rénovation sans excavation",
       "zone": "Ruelle",
       "borough": "Ville-Marie",
@@ -6829,7 +6415,7 @@
       "streets": [],
       "segments": [],
       "start_date": "2026-11-28",
-      "end_date": "2026-12-18",
+      "end_date": "2027-01-29",
       "status": "Permis émis",
       "state": "active",
       "street_closed": false,
@@ -6883,56 +6469,6 @@
       "status": "Permis émis",
       "state": "active",
       "street_closed": false,
-      "distance_m": 792
-    },
-    {
-      "id": "6b216a788fbe0003e45873ad",
-      "permit_id": "OCC-2612WL12690395",
-      "reason": "Construction/rénovation sans excavation",
-      "zone": "Ottawa entre Montagne et Séminaire",
-      "borough": "Le Sud-Ouest",
-      "organization": "Les Entreprises Michaudville",
-      "streets": [
-        "rue Ottawa"
-      ],
-      "segments": [
-        {
-          "street": "rue Ottawa",
-          "from": "Montagne",
-          "to": "Séminaire",
-          "impact": "Rue barrée",
-          "sidewalk": "Obstrué (un passage piéton de 1,5 m est conservé)",
-          "bike_path": "Obstruée",
-          "lines": [
-            [
-              [
-                -73.56065,
-                45.49243
-              ],
-              [
-                -73.56093,
-                45.49205
-              ]
-            ],
-            [
-              [
-                -73.56093,
-                45.49205
-              ],
-              [
-                -73.56147,
-                45.49135
-              ]
-            ]
-          ],
-          "located": "between"
-        }
-      ],
-      "start_date": "2026-12-14",
-      "end_date": "2026-12-16",
-      "status": "Permis émis",
-      "state": "active",
-      "street_closed": true,
       "distance_m": 792
     },
     {
@@ -7140,56 +6676,6 @@
       "distance_m": 802
     },
     {
-      "id": "6b1bf7b48fbe0003e449924a",
-      "permit_id": "OCC-2612YA11941186",
-      "reason": "Construction/rénovation sans excavation",
-      "zone": "Notre-Dame entre Richmond et Saint-Martin",
-      "borough": "Le Sud-Ouest",
-      "organization": "Permis HF",
-      "streets": [
-        "rue Notre-Dame Ouest"
-      ],
-      "segments": [
-        {
-          "street": "rue Notre-Dame Ouest",
-          "from": "Richmond",
-          "to": "Saint-Martin",
-          "impact": "Voie de circulation obstruée",
-          "sidewalk": "Barré",
-          "bike_path": "Aucun impact / non applicable",
-          "lines": [
-            [
-              [
-                -73.5672,
-                45.4901
-              ],
-              [
-                -73.56794,
-                45.48922
-              ]
-            ],
-            [
-              [
-                -73.56794,
-                45.48922
-              ],
-              [
-                -73.56852,
-                45.48839
-              ]
-            ]
-          ],
-          "located": "between"
-        }
-      ],
-      "start_date": "2026-12-16",
-      "end_date": "2026-12-16",
-      "status": "Permis émis",
-      "state": "active",
-      "street_closed": false,
-      "distance_m": 804
-    },
-    {
       "id": "6a9581648d88dc00127dc4eb",
       "permit_id": "OCC-2609CV01334758",
       "reason": "Construction/rénovation sans excavation",
@@ -7230,6 +6716,56 @@
       "distance_m": 805
     },
     {
+      "id": "6b216501ac13d1aee458415c",
+      "permit_id": "OCC-2612MR13503366",
+      "reason": "Construction/rénovation sans excavation",
+      "zone": "Notre-Dame entre Richmond et Saint-Martin",
+      "borough": "Le Sud-Ouest",
+      "organization": "Permis HF",
+      "streets": [
+        "rue Notre-Dame Ouest"
+      ],
+      "segments": [
+        {
+          "street": "rue Notre-Dame Ouest",
+          "from": "Richmond",
+          "to": "Saint-Martin",
+          "impact": "Voie de circulation obstruée",
+          "sidewalk": "Barré",
+          "bike_path": "Aucun impact / non applicable",
+          "lines": [
+            [
+              [
+                -73.5672,
+                45.4901
+              ],
+              [
+                -73.56794,
+                45.48922
+              ]
+            ],
+            [
+              [
+                -73.56794,
+                45.48922
+              ],
+              [
+                -73.56852,
+                45.48839
+              ]
+            ]
+          ],
+          "located": "between"
+        }
+      ],
+      "start_date": "2026-12-17",
+      "end_date": "2026-12-17",
+      "status": "Permis émis",
+      "state": "active",
+      "street_closed": false,
+      "distance_m": 805
+    },
+    {
       "id": "6b19c04fac13d1aee43b4e23",
       "permit_id": "OCC-2612DP11756000",
       "reason": "Entretien",
@@ -7241,6 +6777,37 @@
         "rue Sainte-Catherine Ouest"
       ],
       "segments": [
+        {
+          "street": "rue Sainte-Catherine Ouest",
+          "from": "Saint-Mathieu",
+          "to": "Saint-Marc",
+          "impact": "Voie de stationnement obstruée",
+          "sidewalk": "Obstrué (un passage piéton de 1,5 m est conservé)",
+          "bike_path": "Aucun impact / non applicable",
+          "lines": [
+            [
+              [
+                -73.57855,
+                45.49443
+              ],
+              [
+                -73.57925,
+                45.49382
+              ]
+            ],
+            [
+              [
+                -73.57925,
+                45.49382
+              ],
+              [
+                -73.58042,
+                45.49282
+              ]
+            ]
+          ],
+          "located": "between"
+        },
         {
           "street": "rue Saint-Mathieu",
           "from": "Baile",
@@ -7291,43 +6858,12 @@
             ]
           ],
           "located": "between"
-        },
-        {
-          "street": "rue Sainte-Catherine Ouest",
-          "from": "Saint-Mathieu",
-          "to": "Saint-Marc",
-          "impact": "Voie de stationnement obstruée",
-          "sidewalk": "Obstrué (un passage piéton de 1,5 m est conservé)",
-          "bike_path": "Aucun impact / non applicable",
-          "lines": [
-            [
-              [
-                -73.57855,
-                45.49443
-              ],
-              [
-                -73.57925,
-                45.49382
-              ]
-            ],
-            [
-              [
-                -73.57925,
-                45.49382
-              ],
-              [
-                -73.58042,
-                45.49282
-              ]
-            ]
-          ],
-          "located": "between"
         }
       ],
       "start_date": "2026-12-17",
       "end_date": "2026-12-17",
       "status": "Permis émis",
-      "state": "upcoming",
+      "state": "active",
       "street_closed": false,
       "distance_m": 806
     },
@@ -8061,9 +7597,59 @@
       "start_date": "2026-12-17",
       "end_date": "2026-12-17",
       "status": "Permis émis",
-      "state": "upcoming",
+      "state": "active",
       "street_closed": false,
       "distance_m": 903
+    },
+    {
+      "id": "6b1adbe48fbe0003e4467ba1",
+      "permit_id": "OCC-2612BX13561740",
+      "reason": "Construction/rénovation sans excavation",
+      "zone": "De La Gauchetière entre Saint-Alexandre et Beaver Hall",
+      "borough": "Ville-Marie",
+      "organization": "Groupe Atwill-Morin inc.",
+      "streets": [
+        "rue De La Gauchetière Ouest"
+      ],
+      "segments": [
+        {
+          "street": "rue De La Gauchetière Ouest",
+          "from": "Saint-Alexandre",
+          "to": "Beaver Hall",
+          "impact": "Aucun impact / non applicable",
+          "sidewalk": "Obstrué (un passage piéton de 1,5 m est conservé)",
+          "bike_path": "Aucun impact / non applicable",
+          "lines": [
+            [
+              [
+                -73.56318,
+                45.50364
+              ],
+              [
+                -73.56344,
+                45.50329
+              ]
+            ],
+            [
+              [
+                -73.56344,
+                45.50329
+              ],
+              [
+                -73.5642,
+                45.50223
+              ]
+            ]
+          ],
+          "located": "between"
+        }
+      ],
+      "start_date": "2026-12-16",
+      "end_date": "2026-12-17",
+      "status": "Permis émis",
+      "state": "active",
+      "street_closed": false,
+      "distance_m": 915
     },
     {
       "id": "6b1042062889b2709fe3d775",
@@ -8144,6 +7730,46 @@
       "state": "upcoming",
       "street_closed": false,
       "distance_m": 918
+    },
+    {
+      "id": "6b22d01fac13d1aee45df322",
+      "permit_id": "OCC-2612CZ13611189",
+      "reason": "Construction/rénovation sans excavation",
+      "zone": "Prince entre Ottawa et William",
+      "borough": "Ville-Marie",
+      "organization": "Audom Inc",
+      "streets": [
+        "rue Prince"
+      ],
+      "segments": [
+        {
+          "street": "rue Prince",
+          "from": "Ottawa",
+          "to": "William",
+          "impact": "Aucun impact / non applicable",
+          "sidewalk": "Obstrué (un passage piéton de 1,5 m est conservé)",
+          "bike_path": "Aucun impact / non applicable",
+          "lines": [
+            [
+              [
+                -73.5568,
+                45.49744
+              ],
+              [
+                -73.55814,
+                45.49795
+              ]
+            ]
+          ],
+          "located": "between"
+        }
+      ],
+      "start_date": "2026-12-17",
+      "end_date": "2026-12-18",
+      "status": "Permis émis",
+      "state": "active",
+      "street_closed": false,
+      "distance_m": 922
     },
     {
       "id": "6b19af06ac13d1aee43a956f",
@@ -8326,86 +7952,6 @@
       "distance_m": 940
     },
     {
-      "id": "6b21503a8fbe0003e45712b1",
-      "permit_id": "OCC-2612AL12675380",
-      "reason": "Construction/rénovation sans excavation",
-      "zone": "Drummond entre Mountain et Docteur-Penfield",
-      "borough": "Ville-Marie",
-      "organization": "SMR Experts Inc.",
-      "streets": [
-        "rue Drummond"
-      ],
-      "segments": [
-        {
-          "street": "rue Drummond",
-          "from": "Mountain",
-          "to": "Docteur-Penfield",
-          "impact": "Voie de stationnement obstruée",
-          "sidewalk": "Barré",
-          "bike_path": "Aucun impact / non applicable",
-          "lines": [
-            [
-              [
-                -73.57863,
-                45.50073
-              ],
-              [
-                -73.58117,
-                45.50195
-              ]
-            ]
-          ],
-          "located": "between"
-        }
-      ],
-      "start_date": "2026-12-16",
-      "end_date": "2026-12-16",
-      "status": "Permis émis",
-      "state": "active",
-      "street_closed": false,
-      "distance_m": 940
-    },
-    {
-      "id": "6acd7f47009c7f00133a6bf9",
-      "permit_id": "OCC-2610ZQ11046414",
-      "reason": "Construction/rénovation sans excavation",
-      "zone": "Union entre Sainte-Catherine et De Maisonneuve",
-      "borough": "Ville-Marie",
-      "organization": "Constructions ConCreate ltée.",
-      "streets": [
-        "avenue Union"
-      ],
-      "segments": [
-        {
-          "street": "avenue Union",
-          "from": "Sainte-Catherine",
-          "to": "De Maisonneuve",
-          "impact": "Voie de stationnement obstruée",
-          "sidewalk": "Obstrué (un passage piéton de 1,5 m est conservé)",
-          "bike_path": "Aucun impact / non applicable",
-          "lines": [
-            [
-              [
-                -73.56921,
-                45.50377
-              ],
-              [
-                -73.57108,
-                45.50466
-              ]
-            ]
-          ],
-          "located": "between"
-        }
-      ],
-      "start_date": "2026-10-19",
-      "end_date": "2026-12-18",
-      "status": "Permis émis",
-      "state": "active",
-      "street_closed": false,
-      "distance_m": 941
-    },
-    {
       "id": "6b104952667abf5dcf37e2ca",
       "permit_id": "OCC-2612XC01613565",
       "reason": "Construction/rénovation sans excavation",
@@ -8444,46 +7990,6 @@
       "state": "active",
       "street_closed": false,
       "distance_m": 943
-    },
-    {
-      "id": "6affadbb2889b2709fa22f6d",
-      "permit_id": "OCC-2611ZR16913534",
-      "reason": "Construction/rénovation sans excavation",
-      "zone": "Union entre Sainte-Catherine et De Maisonneuve",
-      "borough": "Ville-Marie",
-      "organization": "Constructions ConCreate ltée.",
-      "streets": [
-        "avenue Union"
-      ],
-      "segments": [
-        {
-          "street": "avenue Union",
-          "from": "Sainte-Catherine",
-          "to": "De Maisonneuve",
-          "impact": "Voie de stationnement obstruée",
-          "sidewalk": "Aucun impact / non applicable",
-          "bike_path": "Aucun impact / non applicable",
-          "lines": [
-            [
-              [
-                -73.56921,
-                45.50377
-              ],
-              [
-                -73.57108,
-                45.50466
-              ]
-            ]
-          ],
-          "located": "between"
-        }
-      ],
-      "start_date": "2026-11-24",
-      "end_date": "2026-12-16",
-      "status": "Permis émis",
-      "state": "active",
-      "street_closed": false,
-      "distance_m": 952
     },
     {
       "id": "6b132620667abf5dcf47ef33",
@@ -8626,56 +8132,6 @@
       "distance_m": 956
     },
     {
-      "id": "6b2159928fbe0003e4577ab8",
-      "permit_id": "OCC-2612OM12695433",
-      "reason": "Construction/rénovation sans excavation",
-      "zone": "Seigneurs entre Payette et Notre-Dame",
-      "borough": "Le Sud-Ouest",
-      "organization": "Divco Limitée",
-      "streets": [
-        "rue des Seigneurs"
-      ],
-      "segments": [
-        {
-          "street": "rue des Seigneurs",
-          "from": "Payette",
-          "to": "Notre-Dame",
-          "impact": "Aucun impact / non applicable",
-          "sidewalk": "Obstrué (un passage piéton de 1,5 m est conservé)",
-          "bike_path": "Aucun impact / non applicable",
-          "lines": [
-            [
-              [
-                -73.56738,
-                45.48695
-              ],
-              [
-                -73.56817,
-                45.48733
-              ]
-            ],
-            [
-              [
-                -73.56817,
-                45.48733
-              ],
-              [
-                -73.56896,
-                45.48769
-              ]
-            ]
-          ],
-          "located": "between"
-        }
-      ],
-      "start_date": "2026-12-15",
-      "end_date": "2026-12-16",
-      "status": "Permis émis",
-      "state": "active",
-      "street_closed": false,
-      "distance_m": 956
-    },
-    {
       "id": "6b2049ffac13d1aee45517e5",
       "permit_id": "OCC-2612GK12593568",
       "reason": "Égouts et aqueducs - Inspection et nettoyage",
@@ -8721,7 +8177,7 @@
       "start_date": "2026-12-17",
       "end_date": "2026-12-17",
       "status": "Permis émis",
-      "state": "upcoming",
+      "state": "active",
       "street_closed": false,
       "distance_m": 958
     },
@@ -9168,62 +8624,54 @@
       "distance_m": 996
     },
     {
-      "id": "6b1af5a9ac13d1aee441ce6b",
-      "permit_id": "OCC-2612SN09106810",
-      "reason": "Entretien",
-      "zone": "Union entre De Maisonneuve et Président-Kennedy",
+      "id": "6b19c16e8fbe0003e4433977",
+      "permit_id": "OCC-2612ZQ08350670",
+      "reason": "Construction/rénovation sans excavation",
+      "zone": "Robert-Bourassa entre Président-Kennedy et University",
       "borough": "Ville-Marie",
-      "organization": null,
+      "organization": "Construction Wolfe Inc.",
       "streets": [
-        "avenue Union"
+        "avenue du Président-Kennedy",
+        "boulevard Robert-Bourassa"
       ],
       "segments": [
         {
-          "street": "avenue Union",
-          "from": "De Maisonneuve",
-          "to": "Président-Kennedy",
+          "street": "boulevard Robert-Bourassa",
+          "from": "Président-Kennedy",
+          "to": "University",
           "impact": "Aucun impact / non applicable",
           "sidewalk": "Obstrué (un passage piéton de 1,5 m est conservé)",
           "bike_path": "Aucun impact / non applicable",
           "lines": [
             [
               [
-                -73.57108,
-                45.50466
+                -73.57159,
+                45.50407
               ],
               [
-                -73.5719,
-                45.50505
+                -73.57245,
+                45.50449
+              ]
+            ],
+            [
+              [
+                -73.57245,
+                45.50449
+              ],
+              [
+                -73.57348,
+                45.50498
               ]
             ]
           ],
           "located": "between"
-        }
-      ],
-      "start_date": "2026-12-15",
-      "end_date": "2026-12-16",
-      "status": "Permis émis",
-      "state": "active",
-      "street_closed": false,
-      "distance_m": 997
-    },
-    {
-      "id": "6b1c42428fbe0003e44c883f",
-      "permit_id": "OCC-2612LI11798038",
-      "reason": "Construction/rénovation sans excavation",
-      "zone": "Président-Kennedy entre Union et Robert-Bourassa",
-      "borough": "Ville-Marie",
-      "organization": "Construction Wolfe Inc.",
-      "streets": [
-        "avenue du Président-Kennedy"
-      ],
-      "segments": [
+        },
         {
           "street": "avenue du Président-Kennedy",
           "from": "Union",
           "to": "Robert-Bourassa",
-          "impact": "Rue barrée",
-          "sidewalk": "Barré",
+          "impact": "Aucun impact / non applicable",
+          "sidewalk": "Obstrué (un passage piéton de 1,5 m est conservé)",
           "bike_path": "Aucun impact / non applicable",
           "lines": [
             [
@@ -9250,12 +8698,12 @@
           "located": "between"
         }
       ],
-      "start_date": "2026-12-16",
-      "end_date": "2026-12-16",
+      "start_date": "2026-12-19",
+      "end_date": "2027-01-30",
       "status": "Permis émis",
-      "state": "active",
-      "street_closed": true,
-      "distance_m": 1000
+      "state": "upcoming",
+      "street_closed": false,
+      "distance_m": 996
     }
   ]
 }

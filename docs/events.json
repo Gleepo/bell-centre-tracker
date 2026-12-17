@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T04:38:42.735325+00:00",
+  "generated": "2026-12-17T16:15:40.664336+00:00",
   "venue": "Bell Centre",
   "events": [
     {
@@ -558,7 +558,7 @@
       "localDate": "2027-07-23",
       "localTime": "19:30:00",
       "dateTimeUTC": "2027-07-23T23:30:00Z",
-      "status": "offsale",
+      "status": "onsale",
       "segment": "Sports",
       "url": "https://www.ticketmaster.ca/crosscanada-series-toronto-tempo-v-minnesota-montreal-quebec-07-23-2027/event/3100658777341A65"
     },
@@ -568,7 +568,7 @@
       "localDate": "2027-07-25",
       "localTime": "15:00:00",
       "dateTimeUTC": "2027-07-25T19:00:00Z",
-      "status": "offsale",
+      "status": "onsale",
       "segment": "Sports",
       "url": "https://www.ticketmaster.ca/crosscanada-series-toronto-tempo-v-new-montreal-quebec-07-25-2027/event/3100658777391A6D"
     },
