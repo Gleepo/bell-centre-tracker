@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19T15:20:47.238843+00:00",
+  "generated": "2026-12-20T15:32:07.079053+00:00",
   "source": "Ville de Montréal — Entraves et travaux en cours",
   "source_url": "https://donnees.montreal.ca/dataset/667342f7-f667-4c3c-9837-65e81312cd8d",
   "attribution": "Données: Ville de Montréal",
@@ -12,11 +12,11 @@
   "radius_m": 1000,
   "horizon_days": 14,
   "counts": {
-    "scanned": 1011,
-    "in_radius": 115,
-    "reported": 51,
-    "active": 49,
-    "upcoming": 2
+    "scanned": 589,
+    "in_radius": 53,
+    "reported": 49,
+    "active": 45,
+    "upcoming": 4
   },
   "closures": [
     {
@@ -1160,108 +1160,6 @@
       "distance_m": 585
     },
     {
-      "id": "6b12e9b02889b2709ff24464",
-      "permit_id": "OCC-2612QY03332303",
-      "reason": "Construction/rénovation avec excavation",
-      "zone": "Inspecteur entre Saint-Paul et Saint-Maurice",
-      "borough": "Le Sud-Ouest",
-      "organization": "LES ENTREPRISES CHARLES MAISONNEUVE LTÉE",
-      "streets": [
-        "rue Saint-Maurice",
-        "rue de l'Inspecteur"
-      ],
-      "segments": [
-        {
-          "street": "rue de l'Inspecteur",
-          "from": "Saint-Paul",
-          "to": "Saint-Maurice",
-          "impact": "Voie de stationnement obstruée",
-          "sidewalk": "Barré",
-          "bike_path": "Aucun impact / non applicable",
-          "lines": [
-            [
-              [
-                -73.56008,
-                45.49613
-              ],
-              [
-                -73.56096,
-                45.49657
-              ]
-            ],
-            [
-              [
-                -73.56096,
-                45.49657
-              ],
-              [
-                -73.56181,
-                45.49698
-              ]
-            ],
-            [
-              [
-                -73.56181,
-                45.49698
-              ],
-              [
-                -73.56204,
-                45.4971
-              ]
-            ]
-          ],
-          "located": "between"
-        },
-        {
-          "street": "rue Saint-Maurice",
-          "from": "Robert-Bourassa",
-          "to": "Inspecteur",
-          "impact": "Voie de stationnement obstruée",
-          "sidewalk": "Barré",
-          "bike_path": "Aucun impact / non applicable",
-          "lines": [
-            [
-              [
-                -73.56028,
-                45.49854
-              ],
-              [
-                -73.56058,
-                45.49825
-              ]
-            ],
-            [
-              [
-                -73.56147,
-                45.49732
-              ],
-              [
-                -73.56181,
-                45.49698
-              ]
-            ],
-            [
-              [
-                -73.56106,
-                45.49777
-              ],
-              [
-                -73.56147,
-                45.49732
-              ]
-            ]
-          ],
-          "located": "between"
-        }
-      ],
-      "start_date": "2026-12-07",
-      "end_date": "2026-12-19",
-      "status": "Permis émis",
-      "state": "active",
-      "street_closed": false,
-      "distance_m": 610
-    },
-    {
       "id": "6ae4863bd4f58c1f36addeef",
       "permit_id": "OCC-2610CX25487523",
       "reason": "Construction/rénovation sans excavation",
@@ -1308,6 +1206,56 @@
       "end_date": "2027-04-30",
       "status": "Permis émis",
       "state": "active",
+      "street_closed": false,
+      "distance_m": 613
+    },
+    {
+      "id": "6b23e785ac13d1aee4631da1",
+      "permit_id": "OCC-2612ME15172533",
+      "reason": "Autre",
+      "zone": "Mansfield entre Cathcart et Sainte-Catherine",
+      "borough": "Ville-Marie",
+      "organization": "LES INSTALLATIONS GRAPHIQUES ADHÉZION INC.",
+      "streets": [
+        "rue Mansfield"
+      ],
+      "segments": [
+        {
+          "street": "rue Mansfield",
+          "from": "Cathcart",
+          "to": "Sainte-Catherine",
+          "impact": "Aucun impact / non applicable",
+          "sidewalk": "Obstrué (un passage piéton de 1,5 m est conservé)",
+          "bike_path": "Aucun impact / non applicable",
+          "lines": [
+            [
+              [
+                -73.5691,
+                45.50014
+              ],
+              [
+                -73.57076,
+                45.50095
+              ]
+            ],
+            [
+              [
+                -73.57076,
+                45.50095
+              ],
+              [
+                -73.5716,
+                45.50134
+              ]
+            ]
+          ],
+          "located": "between"
+        }
+      ],
+      "start_date": "2026-12-22",
+      "end_date": "2026-12-22",
+      "status": "Permis émis",
+      "state": "upcoming",
       "street_closed": false,
       "distance_m": 613
     },
@@ -2018,6 +1966,98 @@
       "end_date": "2027-06-18",
       "status": "Permis émis",
       "state": "active",
+      "street_closed": false,
+      "distance_m": 772
+    },
+    {
+      "id": "6b1c55d7ac13d1aee44aa685",
+      "permit_id": "OCC-2612CG14297672",
+      "reason": "Entretien",
+      "zone": "Sainte-Catherine entre Guy et Saint-Mathieu",
+      "borough": "Ville-Marie",
+      "organization": "Hydro-Québec-Entrave courte durée",
+      "streets": [
+        "rue Saint-Mathieu",
+        "rue Sainte-Catherine Ouest"
+      ],
+      "segments": [
+        {
+          "street": "rue Saint-Mathieu",
+          "from": "Sainte-Catherine",
+          "to": "De Maisonneuve",
+          "impact": "Voie de stationnement obstruée",
+          "sidewalk": "Aucun impact / non applicable",
+          "bike_path": "Aucun impact / non applicable",
+          "lines": [
+            [
+              [
+                -73.57837,
+                45.49331
+              ],
+              [
+                -73.57925,
+                45.49382
+              ]
+            ],
+            [
+              [
+                -73.57925,
+                45.49382
+              ],
+              [
+                -73.58055,
+                45.49458
+              ]
+            ]
+          ],
+          "located": "between"
+        },
+        {
+          "street": "rue Sainte-Catherine Ouest",
+          "from": "Guy",
+          "to": "Saint-Mathieu",
+          "impact": "Voie de stationnement et voie de circulation obstruées",
+          "sidewalk": "Obstrué (un passage piéton de 1,5 m est conservé)",
+          "bike_path": "Aucun impact / non applicable",
+          "lines": [
+            [
+              [
+                -73.57705,
+                45.49584
+              ],
+              [
+                -73.57783,
+                45.49504
+              ]
+            ],
+            [
+              [
+                -73.57783,
+                45.49504
+              ],
+              [
+                -73.57855,
+                45.49443
+              ]
+            ],
+            [
+              [
+                -73.57855,
+                45.49443
+              ],
+              [
+                -73.57925,
+                45.49382
+              ]
+            ]
+          ],
+          "located": "between"
+        }
+      ],
+      "start_date": "2026-12-22",
+      "end_date": "2026-12-22",
+      "status": "Permis émis",
+      "state": "upcoming",
       "street_closed": false,
       "distance_m": 772
     },
@@ -2830,126 +2870,6 @@
       "state": "active",
       "street_closed": false,
       "distance_m": 959
-    },
-    {
-      "id": "6b1abdfb8fbe0003e4451a15",
-      "permit_id": "OCC-2612CI09109665",
-      "reason": "Construction/rénovation sans excavation",
-      "zone": "Drummond entre Mountain et Docteur-Penfield",
-      "borough": "Ville-Marie",
-      "organization": "ST-DENIS THOMPSON INC.",
-      "streets": [
-        "rue Drummond"
-      ],
-      "segments": [
-        {
-          "street": "rue Drummond",
-          "from": "Mountain",
-          "to": "Docteur-Penfield",
-          "impact": "Voie de stationnement obstruée",
-          "sidewalk": "Aucun impact / non applicable",
-          "bike_path": "Aucun impact / non applicable",
-          "lines": [
-            [
-              [
-                -73.57863,
-                45.50073
-              ],
-              [
-                -73.58117,
-                45.50195
-              ]
-            ]
-          ],
-          "located": "between"
-        }
-      ],
-      "start_date": "2026-12-07",
-      "end_date": "2026-12-19",
-      "status": "Permis émis",
-      "state": "active",
-      "street_closed": false,
-      "distance_m": 988
-    },
-    {
-      "id": "6b16af65667abf5dcf4d238b",
-      "permit_id": "OCC-2612XU07444111",
-      "reason": "Égouts et aqueducs - Excavation",
-      "zone": "Sherbrooke entre Côte-des-Neiges et Saint-Mathieu",
-      "borough": "Ville-Marie",
-      "organization": null,
-      "streets": [
-        "rue Sherbrooke Ouest"
-      ],
-      "segments": [
-        {
-          "street": "rue Sherbrooke Ouest",
-          "from": "Côte-des-Neiges",
-          "to": "Saint-Mathieu",
-          "impact": "Voie de stationnement et voie de circulation obstruées",
-          "sidewalk": "Aucun impact / non applicable",
-          "bike_path": "Aucun impact / non applicable",
-          "lines": [
-            [
-              [
-                -73.58177,
-                45.49653
-              ],
-              [
-                -73.58248,
-                45.49572
-              ]
-            ]
-          ],
-          "located": "between"
-        }
-      ],
-      "start_date": "2026-12-11",
-      "end_date": "2026-12-19",
-      "status": "Permis émis",
-      "state": "active",
-      "street_closed": false,
-      "distance_m": 988
-    },
-    {
-      "id": "6b1abc338fbe0003e44508c2",
-      "permit_id": "OCC-2612YT09113106",
-      "reason": "Construction/rénovation sans excavation",
-      "zone": "Drummond entre Mountain et Docteur-Penfield",
-      "borough": "Ville-Marie",
-      "organization": "ST-DENIS THOMPSON INC.",
-      "streets": [
-        "rue Drummond"
-      ],
-      "segments": [
-        {
-          "street": "rue Drummond",
-          "from": "Mountain",
-          "to": "Docteur-Penfield",
-          "impact": "Aucun impact / non applicable",
-          "sidewalk": "Obstrué (un passage piéton de 1,5 m est conservé)",
-          "bike_path": "Aucun impact / non applicable",
-          "lines": [
-            [
-              [
-                -73.57863,
-                45.50073
-              ],
-              [
-                -73.58117,
-                45.50195
-              ]
-            ]
-          ],
-          "located": "between"
-        }
-      ],
-      "start_date": "2026-12-04",
-      "end_date": "2026-12-19",
-      "status": "Permis émis",
-      "state": "active",
-      "street_closed": false,
-      "distance_m": 990
     },
     {
       "id": "6b19c16e8fbe0003e4433977",
