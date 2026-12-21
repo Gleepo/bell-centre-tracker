@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-20T15:32:07.079053+00:00",
+  "generated": "2026-12-21T19:39:28.003109+00:00",
   "source": "Ville de Montréal — Entraves et travaux en cours",
   "source_url": "https://donnees.montreal.ca/dataset/667342f7-f667-4c3c-9837-65e81312cd8d",
   "attribution": "Données: Ville de Montréal",
@@ -12,11 +12,11 @@
   "radius_m": 1000,
   "horizon_days": 14,
   "counts": {
-    "scanned": 589,
-    "in_radius": 53,
+    "scanned": 575,
+    "in_radius": 49,
     "reported": 49,
-    "active": 45,
-    "upcoming": 4
+    "active": 47,
+    "upcoming": 2
   },
   "closures": [
     {
@@ -1045,7 +1045,7 @@
       "start_date": "2026-12-21",
       "end_date": "2026-12-22",
       "status": "Permis émis",
-      "state": "upcoming",
+      "state": "active",
       "street_closed": false,
       "distance_m": 524
     },
@@ -1769,7 +1769,7 @@
       "start_date": "2026-12-21",
       "end_date": "2026-12-21",
       "status": "Permis émis",
-      "state": "upcoming",
+      "state": "active",
       "street_closed": false,
       "distance_m": 741
     },

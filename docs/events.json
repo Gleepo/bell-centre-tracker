@@ -1,17 +1,7 @@
 {
-  "generated": "2026-12-18T16:02:32.225750+00:00",
+  "generated": "2026-12-21T19:39:22.188980+00:00",
   "venue": "Bell Centre",
   "events": [
-    {
-      "id": "1AsZkpdGke-OAMP",
-      "name": "Visite Découverte Du Centre Bell - Bell Centre Discovery Tour",
-      "localDate": "2026-12-20",
-      "localTime": null,
-      "dateTimeUTC": null,
-      "status": "onsale",
-      "segment": "Miscellaneous",
-      "url": "https://www.ticketmaster.ca/visite-decouverte-du-centre-bell-bell-montreal-quebec-12-20-2026/event/31006583A1805DE5"
-    },
     {
       "id": "17G8v0G62l1XIL-",
       "name": "Montreal Canadiens vs. Toronto Maple Leafs",
@@ -651,6 +641,16 @@
       "status": "onsale",
       "segment": "Music",
       "url": "https://www.ticketmaster.ca/fredz-montreal-quebec-12-03-2027/event/3100652BA2DD7681"
+    },
+    {
+      "id": "1AsZkp8GkeDTM9y",
+      "name": "Taskmaster Live on Stage: The World Tour",
+      "localDate": "2028-12-01",
+      "localTime": "20:00:00",
+      "dateTimeUTC": "2028-12-02T01:00:00Z",
+      "status": "offsale",
+      "segment": "Arts & Theatre",
+      "url": "https://www.ticketmaster.ca/taskmaster-live-on-stage-the-world-montreal-quebec-12-01-2028/event/31006590BBFF75F9"
     }
   ]
 }
