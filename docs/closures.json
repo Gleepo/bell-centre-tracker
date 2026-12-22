@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T19:39:28.003109+00:00",
+  "generated": "2026-12-22T17:22:18.619180+00:00",
   "source": "Ville de Montréal — Entraves et travaux en cours",
   "source_url": "https://donnees.montreal.ca/dataset/667342f7-f667-4c3c-9837-65e81312cd8d",
   "attribution": "Données: Ville de Montréal",
@@ -12,11 +12,11 @@
   "radius_m": 1000,
   "horizon_days": 14,
   "counts": {
-    "scanned": 575,
-    "in_radius": 49,
-    "reported": 49,
-    "active": 47,
-    "upcoming": 2
+    "scanned": 593,
+    "in_radius": 51,
+    "reported": 50,
+    "active": 50,
+    "upcoming": 0
   },
   "closures": [
     {
@@ -752,6 +752,46 @@
       "distance_m": 405
     },
     {
+      "id": "6b28261cf2c43cc604325907",
+      "permit_id": "OCC-2612WQ17790801",
+      "reason": "Entretien",
+      "zone": "Lusignan entre Saint-Jacques et Saint-Antoine",
+      "borough": "Ville-Marie",
+      "organization": "Hydro-Québec-Entrave courte durée",
+      "streets": [
+        "rue Lusignan"
+      ],
+      "segments": [
+        {
+          "street": "rue Lusignan",
+          "from": "Saint-Jacques",
+          "to": "Saint-Antoine",
+          "impact": "Voie de stationnement et voie de circulation obstruées",
+          "sidewalk": "Barré",
+          "bike_path": "Aucun impact / non applicable",
+          "lines": [
+            [
+              [
+                -73.56923,
+                45.49218
+              ],
+              [
+                -73.57142,
+                45.49323
+              ]
+            ]
+          ],
+          "located": "between"
+        }
+      ],
+      "start_date": "2026-12-22",
+      "end_date": "2026-12-22",
+      "status": "Permis émis",
+      "state": "active",
+      "street_closed": false,
+      "distance_m": 407
+    },
+    {
       "id": "6b21af9aac13d1aee45ad669",
       "permit_id": "OCC-2612OD13419339",
       "reason": "Construction/rénovation avec excavation",
@@ -1255,7 +1295,7 @@
       "start_date": "2026-12-22",
       "end_date": "2026-12-22",
       "status": "Permis émis",
-      "state": "upcoming",
+      "state": "active",
       "street_closed": false,
       "distance_m": 613
     },
@@ -1694,86 +1734,6 @@
       "distance_m": 729
     },
     {
-      "id": "6b25a797f2c43cc60431fef3",
-      "permit_id": "OCC-2612ZI15480067",
-      "reason": "Autre",
-      "zone": "Drummond entre De Maisonneuve et Sherbrooke",
-      "borough": "Ville-Marie",
-      "organization": "Agence de mobilité durable",
-      "streets": [
-        "rue Drummond"
-      ],
-      "segments": [
-        {
-          "street": "rue Drummond",
-          "from": "De Maisonneuve",
-          "to": "Sherbrooke",
-          "impact": "Voie de stationnement obstruée",
-          "sidewalk": "Aucun impact / non applicable",
-          "bike_path": "Aucun impact / non applicable",
-          "lines": [
-            [
-              [
-                -73.57428,
-                45.49864
-              ],
-              [
-                -73.57616,
-                45.49954
-              ]
-            ],
-            [
-              [
-                -73.57616,
-                45.49954
-              ],
-              [
-                -73.5774,
-                45.50014
-              ]
-            ],
-            [
-              [
-                -73.57798,
-                45.50041
-              ],
-              [
-                -73.57863,
-                45.50073
-              ]
-            ],
-            [
-              [
-                -73.5774,
-                45.50014
-              ],
-              [
-                -73.57798,
-                45.50041
-              ]
-            ],
-            [
-              [
-                -73.5774,
-                45.50014
-              ],
-              [
-                -73.57798,
-                45.50041
-              ]
-            ]
-          ],
-          "located": "between"
-        }
-      ],
-      "start_date": "2026-12-21",
-      "end_date": "2026-12-21",
-      "status": "Permis émis",
-      "state": "active",
-      "street_closed": false,
-      "distance_m": 741
-    },
-    {
       "id": "6aee05d92889b2709f48c9af",
       "permit_id": "OCC-2611TI07596059",
       "reason": "Construction/rénovation avec excavation",
@@ -2057,7 +2017,7 @@
       "start_date": "2026-12-22",
       "end_date": "2026-12-22",
       "status": "Permis émis",
-      "state": "upcoming",
+      "state": "active",
       "street_closed": false,
       "distance_m": 772
     },
@@ -2120,6 +2080,188 @@
       "state": "active",
       "street_closed": false,
       "distance_m": 773
+    },
+    {
+      "id": "6b25a4c478cadc439c8e547f",
+      "permit_id": "OCC-2612GH17742545",
+      "reason": "Autre",
+      "zone": "Robert-Bourassa entre Duke et Duke",
+      "borough": "Ville-Marie",
+      "organization": "Développement Squarefootage inc.",
+      "streets": [
+        "boulevard Robert-Bourassa",
+        "rue Saint-Paul Ouest"
+      ],
+      "segments": [
+        {
+          "street": "rue Saint-Paul Ouest",
+          "from": "Dupré",
+          "to": "Duke",
+          "impact": "Rue barrée",
+          "sidewalk": "Barré",
+          "bike_path": "Aucun impact / non applicable",
+          "lines": [
+            [
+              [
+                -73.55805,
+                45.4994
+              ],
+              [
+                -73.55937,
+                45.49809
+              ]
+            ],
+            [
+              [
+                -73.55937,
+                45.49809
+              ],
+              [
+                -73.55969,
+                45.49781
+              ]
+            ],
+            [
+              [
+                -73.56058,
+                45.49692
+              ],
+              [
+                -73.56096,
+                45.49657
+              ]
+            ],
+            [
+              [
+                -73.56017,
+                45.49736
+              ],
+              [
+                -73.56058,
+                45.49692
+              ]
+            ]
+          ],
+          "located": "near-point"
+        },
+        {
+          "street": "boulevard Robert-Bourassa",
+          "from": "Duke",
+          "to": "Duke",
+          "impact": "Voie de circulation obstruée",
+          "sidewalk": "Barré",
+          "bike_path": "Aucun impact / non applicable",
+          "lines": [
+            [
+              [
+                -73.55874,
+                45.49738
+              ],
+              [
+                -73.55969,
+                45.49781
+              ]
+            ],
+            [
+              [
+                -73.55969,
+                45.49781
+              ],
+              [
+                -73.56058,
+                45.49825
+              ]
+            ],
+            [
+              [
+                -73.56058,
+                45.49825
+              ],
+              [
+                -73.56126,
+                45.49855
+              ]
+            ],
+            [
+              [
+                -73.56017,
+                45.49736
+              ],
+              [
+                -73.56106,
+                45.49777
+              ]
+            ],
+            [
+              [
+                -73.56106,
+                45.49777
+              ],
+              [
+                -73.56154,
+                45.49802
+              ]
+            ],
+            [
+              [
+                -73.56154,
+                45.49802
+              ],
+              [
+                -73.56237,
+                45.49878
+              ]
+            ],
+            [
+              [
+                -73.55917,
+                45.49695
+              ],
+              [
+                -73.56017,
+                45.49736
+              ]
+            ],
+            [
+              [
+                -73.56126,
+                45.49855
+              ],
+              [
+                -73.56253,
+                45.49913
+              ]
+            ],
+            [
+              [
+                -73.55762,
+                45.49637
+              ],
+              [
+                -73.55917,
+                45.49695
+              ]
+            ],
+            [
+              [
+                -73.55727,
+                45.49682
+              ],
+              [
+                -73.55874,
+                45.49738
+              ]
+            ]
+          ],
+          "located": "near-point"
+        }
+      ],
+      "start_date": "2026-12-19",
+      "end_date": "2026-12-29",
+      "status": "Permis émis",
+      "state": "active",
+      "street_closed": true,
+      "distance_m": 785
     },
     {
       "id": "6b2160a28fbe0003e457ebad",
