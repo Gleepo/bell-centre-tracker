@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22T17:22:18.619180+00:00",
+  "generated": "2026-12-23T16:59:55.368434+00:00",
   "source": "Ville de Montréal — Entraves et travaux en cours",
   "source_url": "https://donnees.montreal.ca/dataset/667342f7-f667-4c3c-9837-65e81312cd8d",
   "attribution": "Données: Ville de Montréal",
@@ -12,10 +12,10 @@
   "radius_m": 1000,
   "horizon_days": 14,
   "counts": {
-    "scanned": 593,
+    "scanned": 580,
     "in_radius": 51,
-    "reported": 50,
-    "active": 50,
+    "reported": 47,
+    "active": 47,
     "upcoming": 0
   },
   "closures": [
@@ -636,6 +636,46 @@
       "distance_m": 318
     },
     {
+      "id": "6b2adcf278cadc439c962915",
+      "permit_id": "OCC-2612OW18923964",
+      "reason": "Construction/rénovation sans excavation",
+      "zone": "Saint-Jacques entre Lucien-L'Allier et Versailles",
+      "borough": "Ville-Marie",
+      "organization": "Demdev",
+      "streets": [
+        "rue Saint-Jacques"
+      ],
+      "segments": [
+        {
+          "street": "rue Saint-Jacques",
+          "from": "Lucien-L'Allier",
+          "to": "Versailles",
+          "impact": "Voie de stationnement obstruée",
+          "sidewalk": "Aucun impact / non applicable",
+          "bike_path": "Aucun impact / non applicable",
+          "lines": [
+            [
+              [
+                -73.56812,
+                45.49333
+              ],
+              [
+                -73.56868,
+                45.49275
+              ]
+            ]
+          ],
+          "located": "between"
+        }
+      ],
+      "start_date": "2026-12-22",
+      "end_date": "2026-12-25",
+      "status": "Permis émis",
+      "state": "active",
+      "street_closed": false,
+      "distance_m": 323
+    },
+    {
       "id": "69cd5def1b9d4a00123ba8cc",
       "permit_id": "OCC-2604MS00679450",
       "reason": "Puits d'accès - Construction/réparation",
@@ -750,46 +790,6 @@
       "state": "active",
       "street_closed": false,
       "distance_m": 405
-    },
-    {
-      "id": "6b28261cf2c43cc604325907",
-      "permit_id": "OCC-2612WQ17790801",
-      "reason": "Entretien",
-      "zone": "Lusignan entre Saint-Jacques et Saint-Antoine",
-      "borough": "Ville-Marie",
-      "organization": "Hydro-Québec-Entrave courte durée",
-      "streets": [
-        "rue Lusignan"
-      ],
-      "segments": [
-        {
-          "street": "rue Lusignan",
-          "from": "Saint-Jacques",
-          "to": "Saint-Antoine",
-          "impact": "Voie de stationnement et voie de circulation obstruées",
-          "sidewalk": "Barré",
-          "bike_path": "Aucun impact / non applicable",
-          "lines": [
-            [
-              [
-                -73.56923,
-                45.49218
-              ],
-              [
-                -73.57142,
-                45.49323
-              ]
-            ]
-          ],
-          "located": "between"
-        }
-      ],
-      "start_date": "2026-12-22",
-      "end_date": "2026-12-22",
-      "status": "Permis émis",
-      "state": "active",
-      "street_closed": false,
-      "distance_m": 407
     },
     {
       "id": "6b21af9aac13d1aee45ad669",
@@ -968,128 +968,6 @@
       "distance_m": 515
     },
     {
-      "id": "6b20011dac13d1aee4525bcb",
-      "permit_id": "OCC-2612BU12600948",
-      "reason": "Entretien",
-      "zone": "René-Lévesque entre Guy et Amesbury",
-      "borough": "Ville-Marie",
-      "organization": "Hydro-Québec-Entrave courte durée",
-      "streets": [
-        "boulevard René-Lévesque Ouest",
-        "rue Guy"
-      ],
-      "segments": [
-        {
-          "street": "boulevard René-Lévesque Ouest",
-          "from": "Guy",
-          "to": "Amesbury",
-          "impact": "Voie de stationnement et voie de circulation obstruées",
-          "sidewalk": "Aucun impact / non applicable",
-          "bike_path": "Aucun impact / non applicable",
-          "lines": [
-            [
-              [
-                -73.57441,
-                45.49456
-              ],
-              [
-                -73.57509,
-                45.49385
-              ]
-            ],
-            [
-              [
-                -73.57509,
-                45.49385
-              ],
-              [
-                -73.57589,
-                45.49302
-              ]
-            ],
-            [
-              [
-                -73.57426,
-                45.4945
-              ],
-              [
-                -73.57495,
-                45.49379
-              ]
-            ],
-            [
-              [
-                -73.57495,
-                45.49379
-              ],
-              [
-                -73.57575,
-                45.49295
-              ]
-            ]
-          ],
-          "located": "between"
-        },
-        {
-          "street": "rue Guy",
-          "from": "Argyle",
-          "to": "René-Lévesque",
-          "impact": "Voie de stationnement et voie de circulation obstruées",
-          "sidewalk": "Aucun impact / non applicable",
-          "bike_path": "Obstruée",
-          "lines": [
-            [
-              [
-                -73.57322,
-                45.49298
-              ],
-              [
-                -73.57495,
-                45.49379
-              ]
-            ],
-            [
-              [
-                -73.57495,
-                45.49379
-              ],
-              [
-                -73.57509,
-                45.49385
-              ]
-            ],
-            [
-              [
-                -73.5728,
-                45.49277
-              ],
-              [
-                -73.57306,
-                45.4929
-              ]
-            ],
-            [
-              [
-                -73.57306,
-                45.4929
-              ],
-              [
-                -73.57322,
-                45.49298
-              ]
-            ]
-          ],
-          "located": "between"
-        }
-      ],
-      "start_date": "2026-12-21",
-      "end_date": "2026-12-22",
-      "status": "Permis émis",
-      "state": "active",
-      "street_closed": false,
-      "distance_m": 524
-    },
-    {
       "id": "6b083468667abf5dcf11691c",
       "permit_id": "OCC-2611PB25519394",
       "reason": "Construction/rénovation sans excavation",
@@ -1244,56 +1122,6 @@
       ],
       "start_date": "2026-10-28",
       "end_date": "2027-04-30",
-      "status": "Permis émis",
-      "state": "active",
-      "street_closed": false,
-      "distance_m": 613
-    },
-    {
-      "id": "6b23e785ac13d1aee4631da1",
-      "permit_id": "OCC-2612ME15172533",
-      "reason": "Autre",
-      "zone": "Mansfield entre Cathcart et Sainte-Catherine",
-      "borough": "Ville-Marie",
-      "organization": "LES INSTALLATIONS GRAPHIQUES ADHÉZION INC.",
-      "streets": [
-        "rue Mansfield"
-      ],
-      "segments": [
-        {
-          "street": "rue Mansfield",
-          "from": "Cathcart",
-          "to": "Sainte-Catherine",
-          "impact": "Aucun impact / non applicable",
-          "sidewalk": "Obstrué (un passage piéton de 1,5 m est conservé)",
-          "bike_path": "Aucun impact / non applicable",
-          "lines": [
-            [
-              [
-                -73.5691,
-                45.50014
-              ],
-              [
-                -73.57076,
-                45.50095
-              ]
-            ],
-            [
-              [
-                -73.57076,
-                45.50095
-              ],
-              [
-                -73.5716,
-                45.50134
-              ]
-            ]
-          ],
-          "located": "between"
-        }
-      ],
-      "start_date": "2026-12-22",
-      "end_date": "2026-12-22",
       "status": "Permis émis",
       "state": "active",
       "street_closed": false,
@@ -1924,98 +1752,6 @@
       ],
       "start_date": "2026-06-20",
       "end_date": "2027-06-18",
-      "status": "Permis émis",
-      "state": "active",
-      "street_closed": false,
-      "distance_m": 772
-    },
-    {
-      "id": "6b1c55d7ac13d1aee44aa685",
-      "permit_id": "OCC-2612CG14297672",
-      "reason": "Entretien",
-      "zone": "Sainte-Catherine entre Guy et Saint-Mathieu",
-      "borough": "Ville-Marie",
-      "organization": "Hydro-Québec-Entrave courte durée",
-      "streets": [
-        "rue Saint-Mathieu",
-        "rue Sainte-Catherine Ouest"
-      ],
-      "segments": [
-        {
-          "street": "rue Saint-Mathieu",
-          "from": "Sainte-Catherine",
-          "to": "De Maisonneuve",
-          "impact": "Voie de stationnement obstruée",
-          "sidewalk": "Aucun impact / non applicable",
-          "bike_path": "Aucun impact / non applicable",
-          "lines": [
-            [
-              [
-                -73.57837,
-                45.49331
-              ],
-              [
-                -73.57925,
-                45.49382
-              ]
-            ],
-            [
-              [
-                -73.57925,
-                45.49382
-              ],
-              [
-                -73.58055,
-                45.49458
-              ]
-            ]
-          ],
-          "located": "between"
-        },
-        {
-          "street": "rue Sainte-Catherine Ouest",
-          "from": "Guy",
-          "to": "Saint-Mathieu",
-          "impact": "Voie de stationnement et voie de circulation obstruées",
-          "sidewalk": "Obstrué (un passage piéton de 1,5 m est conservé)",
-          "bike_path": "Aucun impact / non applicable",
-          "lines": [
-            [
-              [
-                -73.57705,
-                45.49584
-              ],
-              [
-                -73.57783,
-                45.49504
-              ]
-            ],
-            [
-              [
-                -73.57783,
-                45.49504
-              ],
-              [
-                -73.57855,
-                45.49443
-              ]
-            ],
-            [
-              [
-                -73.57855,
-                45.49443
-              ],
-              [
-                -73.57925,
-                45.49382
-              ]
-            ]
-          ],
-          "located": "between"
-        }
-      ],
-      "start_date": "2026-12-22",
-      "end_date": "2026-12-22",
       "status": "Permis émis",
       "state": "active",
       "street_closed": false,
