@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23T16:59:55.368434+00:00",
+  "generated": "2026-12-24T16:59:57.272148+00:00",
   "source": "Ville de Montréal — Entraves et travaux en cours",
   "source_url": "https://donnees.montreal.ca/dataset/667342f7-f667-4c3c-9837-65e81312cd8d",
   "attribution": "Données: Ville de Montréal",
@@ -12,10 +12,10 @@
   "radius_m": 1000,
   "horizon_days": 14,
   "counts": {
-    "scanned": 580,
-    "in_radius": 51,
-    "reported": 47,
-    "active": 47,
+    "scanned": 532,
+    "in_radius": 48,
+    "reported": 45,
+    "active": 45,
     "upcoming": 0
   },
   "closures": [
@@ -634,46 +634,6 @@
       "state": "active",
       "street_closed": true,
       "distance_m": 318
-    },
-    {
-      "id": "6b2adcf278cadc439c962915",
-      "permit_id": "OCC-2612OW18923964",
-      "reason": "Construction/rénovation sans excavation",
-      "zone": "Saint-Jacques entre Lucien-L'Allier et Versailles",
-      "borough": "Ville-Marie",
-      "organization": "Demdev",
-      "streets": [
-        "rue Saint-Jacques"
-      ],
-      "segments": [
-        {
-          "street": "rue Saint-Jacques",
-          "from": "Lucien-L'Allier",
-          "to": "Versailles",
-          "impact": "Voie de stationnement obstruée",
-          "sidewalk": "Aucun impact / non applicable",
-          "bike_path": "Aucun impact / non applicable",
-          "lines": [
-            [
-              [
-                -73.56812,
-                45.49333
-              ],
-              [
-                -73.56868,
-                45.49275
-              ]
-            ]
-          ],
-          "located": "between"
-        }
-      ],
-      "start_date": "2026-12-22",
-      "end_date": "2026-12-25",
-      "status": "Permis émis",
-      "state": "active",
-      "street_closed": false,
-      "distance_m": 323
     },
     {
       "id": "69cd5def1b9d4a00123ba8cc",
@@ -1476,90 +1436,6 @@
       "state": "active",
       "street_closed": false,
       "distance_m": 722
-    },
-    {
-      "id": "6b21866d8fbe0003e45965b7",
-      "permit_id": "OCC-2612VG13647294",
-      "reason": "Construction/rénovation sans excavation",
-      "zone": "Palace entre Cathcart et Cathcart",
-      "borough": "Ville-Marie",
-      "organization": "Groupe Art inc",
-      "streets": [
-        "ruelle Palace"
-      ],
-      "segments": [
-        {
-          "street": "ruelle Palace",
-          "from": "Cathcart",
-          "to": "Cathcart",
-          "impact": "Voie de stationnement obstruée",
-          "sidewalk": "Aucun impact / non applicable",
-          "bike_path": "Aucun impact / non applicable",
-          "lines": [
-            [
-              [
-                -73.56925,
-                45.50248
-              ],
-              [
-                -73.56967,
-                45.50268
-              ]
-            ],
-            [
-              [
-                -73.56938,
-                45.50297
-              ],
-              [
-                -73.56967,
-                45.50268
-              ]
-            ],
-            [
-              [
-                -73.56967,
-                45.50268
-              ],
-              [
-                -73.56989,
-                45.50246
-              ]
-            ],
-            [
-              [
-                -73.56989,
-                45.50246
-              ],
-              [
-                -73.56996,
-                45.50238
-              ]
-            ],
-            [
-              [
-                -73.56996,
-                45.50238
-              ],
-              [
-                -73.57024,
-                45.50205
-              ],
-              [
-                -73.56985,
-                45.50186
-              ]
-            ]
-          ],
-          "located": "near-point"
-        }
-      ],
-      "start_date": "2026-12-17",
-      "end_date": "2026-12-23",
-      "status": "Permis émis",
-      "state": "active",
-      "street_closed": false,
-      "distance_m": 729
     },
     {
       "id": "6aee05d92889b2709f48c9af",
