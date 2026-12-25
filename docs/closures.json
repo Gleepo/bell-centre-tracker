@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24T16:59:57.272148+00:00",
+  "generated": "2026-12-25T17:01:34.157558+00:00",
   "source": "Ville de Montréal — Entraves et travaux en cours",
   "source_url": "https://donnees.montreal.ca/dataset/667342f7-f667-4c3c-9837-65e81312cd8d",
   "attribution": "Données: Ville de Montréal",
@@ -12,8 +12,8 @@
   "radius_m": 1000,
   "horizon_days": 14,
   "counts": {
-    "scanned": 532,
-    "in_radius": 48,
+    "scanned": 447,
+    "in_radius": 45,
     "reported": 45,
     "active": 45,
     "upcoming": 0
