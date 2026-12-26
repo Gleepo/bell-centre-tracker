@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-25T17:01:34.157558+00:00",
+  "generated": "2026-12-26T16:00:01.888436+00:00",
   "source": "Ville de Montréal — Entraves et travaux en cours",
   "source_url": "https://donnees.montreal.ca/dataset/667342f7-f667-4c3c-9837-65e81312cd8d",
   "attribution": "Données: Ville de Montréal",
@@ -12,10 +12,10 @@
   "radius_m": 1000,
   "horizon_days": 14,
   "counts": {
-    "scanned": 447,
+    "scanned": 452,
     "in_radius": 45,
-    "reported": 45,
-    "active": 45,
+    "reported": 44,
+    "active": 44,
     "upcoming": 0
   },
   "closures": [
@@ -634,56 +634,6 @@
       "state": "active",
       "street_closed": true,
       "distance_m": 318
-    },
-    {
-      "id": "69cd5def1b9d4a00123ba8cc",
-      "permit_id": "OCC-2604MS00679450",
-      "reason": "Puits d'accès - Construction/réparation",
-      "zone": "Peel entre René-Lévesque et Cypress",
-      "borough": "Ville-Marie",
-      "organization": "Pomerleau",
-      "streets": [
-        "rue Peel"
-      ],
-      "segments": [
-        {
-          "street": "rue Peel",
-          "from": "René-Lévesque",
-          "to": "Cypress",
-          "impact": "Voie de stationnement obstruée",
-          "sidewalk": "Aucun impact / non applicable",
-          "bike_path": "Aucun impact / non applicable",
-          "lines": [
-            [
-              [
-                -73.57038,
-                45.49878
-              ],
-              [
-                -73.57162,
-                45.49941
-              ]
-            ],
-            [
-              [
-                -73.57029,
-                45.49866
-              ],
-              [
-                -73.57038,
-                45.49878
-              ]
-            ]
-          ],
-          "located": "between"
-        }
-      ],
-      "start_date": "2026-04-01",
-      "end_date": "2026-12-25",
-      "status": "Permis émis",
-      "state": "active",
-      "street_closed": false,
-      "distance_m": 344
     },
     {
       "id": "685e913c6851db0019cc4171",
