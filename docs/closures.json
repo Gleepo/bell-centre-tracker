@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-26T16:00:01.888436+00:00",
+  "generated": "2026-12-27T16:46:38.581886+00:00",
   "source": "Ville de Montréal — Entraves et travaux en cours",
   "source_url": "https://donnees.montreal.ca/dataset/667342f7-f667-4c3c-9837-65e81312cd8d",
   "attribution": "Données: Ville de Montréal",
@@ -12,11 +12,11 @@
   "radius_m": 1000,
   "horizon_days": 14,
   "counts": {
-    "scanned": 452,
+    "scanned": 470,
     "in_radius": 45,
-    "reported": 44,
+    "reported": 45,
     "active": 44,
-    "upcoming": 0
+    "upcoming": 1
   },
   "closures": [
     {
@@ -1112,6 +1112,108 @@
       "state": "active",
       "street_closed": false,
       "distance_m": 652
+    },
+    {
+      "id": "6b22f3b7ac13d1aee45f46d4",
+      "permit_id": "OCC-2612XS15394930",
+      "reason": "Entretien",
+      "zone": "Saint-Antoine entre Richmond et Seigneurs",
+      "borough": "Le Sud-Ouest",
+      "organization": "Hydro-Québec-Entrave courte durée",
+      "streets": [
+        "rue Saint-Antoine Ouest",
+        "rue Saint-Martin"
+      ],
+      "segments": [
+        {
+          "street": "rue Saint-Antoine Ouest",
+          "from": "Richmond",
+          "to": "Seigneurs",
+          "impact": "Voie de circulation obstruée",
+          "sidewalk": "Aucun impact / non applicable",
+          "bike_path": "Barrée",
+          "lines": [
+            [
+              [
+                -73.57304,
+                45.49193
+              ],
+              [
+                -73.57345,
+                45.4916
+              ]
+            ],
+            [
+              [
+                -73.57345,
+                45.4916
+              ],
+              [
+                -73.57408,
+                45.49109
+              ]
+            ],
+            [
+              [
+                -73.57408,
+                45.49109
+              ],
+              [
+                -73.57484,
+                45.49049
+              ]
+            ],
+            [
+              [
+                -73.57484,
+                45.49049
+              ],
+              [
+                -73.57563,
+                45.48987
+              ]
+            ]
+          ],
+          "located": "between"
+        },
+        {
+          "street": "rue Saint-Martin",
+          "from": "Coursol",
+          "to": "Saint-Antoine",
+          "impact": "Voie de stationnement et voie de circulation obstruées",
+          "sidewalk": "Barré",
+          "bike_path": "Aucun impact / non applicable",
+          "lines": [
+            [
+              [
+                -73.57341,
+                45.49077
+              ],
+              [
+                -73.57408,
+                45.49109
+              ]
+            ],
+            [
+              [
+                -73.57324,
+                45.49068
+              ],
+              [
+                -73.57341,
+                45.49077
+              ]
+            ]
+          ],
+          "located": "between"
+        }
+      ],
+      "start_date": "2026-12-29",
+      "end_date": "2026-12-29",
+      "status": "Permis émis",
+      "state": "upcoming",
+      "street_closed": false,
+      "distance_m": 654
     },
     {
       "id": "6b23fdf9ac13d1aee463be8c",
