@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-28T20:36:42.061818+00:00",
+  "generated": "2026-12-29T17:42:10.400391+00:00",
   "source": "Ville de Montréal — Entraves et travaux en cours",
   "source_url": "https://donnees.montreal.ca/dataset/667342f7-f667-4c3c-9837-65e81312cd8d",
   "attribution": "Données: Ville de Montréal",
@@ -12,10 +12,10 @@
   "radius_m": 1000,
   "horizon_days": 14,
   "counts": {
-    "scanned": 497,
-    "in_radius": 46,
-    "reported": 46,
-    "active": 44,
+    "scanned": 506,
+    "in_radius": 47,
+    "reported": 47,
+    "active": 45,
     "upcoming": 2
   },
   "closures": [
@@ -1301,7 +1301,7 @@
       "start_date": "2026-12-29",
       "end_date": "2026-12-29",
       "status": "Permis émis",
-      "state": "upcoming",
+      "state": "active",
       "street_closed": false,
       "distance_m": 654
     },
@@ -2848,6 +2848,46 @@
       "state": "active",
       "street_closed": false,
       "distance_m": 996
+    },
+    {
+      "id": "6b2517a68fbe0003e466dbf2",
+      "permit_id": "OCC-2612EW15169507",
+      "reason": "Entretien",
+      "zone": "Drummond entre Mountain et Docteur-Penfield",
+      "borough": "Ville-Marie",
+      "organization": "Hydro-Québec-Entrave courte durée",
+      "streets": [
+        "rue Drummond"
+      ],
+      "segments": [
+        {
+          "street": "rue Drummond",
+          "from": "Mountain",
+          "to": "Docteur-Penfield",
+          "impact": "Voie de stationnement et voie de circulation obstruées",
+          "sidewalk": "Barré",
+          "bike_path": "Aucun impact / non applicable",
+          "lines": [
+            [
+              [
+                -73.57863,
+                45.50073
+              ],
+              [
+                -73.58117,
+                45.50195
+              ]
+            ]
+          ],
+          "located": "between"
+        }
+      ],
+      "start_date": "2026-12-31",
+      "end_date": "2026-12-31",
+      "status": "Permis émis",
+      "state": "upcoming",
+      "street_closed": false,
+      "distance_m": 999
     }
   ]
 }
