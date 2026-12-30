@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-29T17:42:10.400391+00:00",
+  "generated": "2026-12-30T20:35:29.538771+00:00",
   "source": "Ville de Montréal — Entraves et travaux en cours",
   "source_url": "https://donnees.montreal.ca/dataset/667342f7-f667-4c3c-9837-65e81312cd8d",
   "attribution": "Données: Ville de Montréal",
@@ -12,11 +12,11 @@
   "radius_m": 1000,
   "horizon_days": 14,
   "counts": {
-    "scanned": 506,
-    "in_radius": 47,
-    "reported": 47,
-    "active": 45,
-    "upcoming": 2
+    "scanned": 519,
+    "in_radius": 51,
+    "reported": 49,
+    "active": 44,
+    "upcoming": 5
   },
   "closures": [
     {
@@ -1123,7 +1123,7 @@
       "start_date": "2026-12-30",
       "end_date": "2026-12-30",
       "status": "Permis émis",
-      "state": "upcoming",
+      "state": "active",
       "street_closed": true,
       "distance_m": 626
     },
@@ -1202,108 +1202,6 @@
       "state": "active",
       "street_closed": false,
       "distance_m": 652
-    },
-    {
-      "id": "6b22f3b7ac13d1aee45f46d4",
-      "permit_id": "OCC-2612XS15394930",
-      "reason": "Entretien",
-      "zone": "Saint-Antoine entre Richmond et Seigneurs",
-      "borough": "Le Sud-Ouest",
-      "organization": "Hydro-Québec-Entrave courte durée",
-      "streets": [
-        "rue Saint-Antoine Ouest",
-        "rue Saint-Martin"
-      ],
-      "segments": [
-        {
-          "street": "rue Saint-Antoine Ouest",
-          "from": "Richmond",
-          "to": "Seigneurs",
-          "impact": "Voie de circulation obstruée",
-          "sidewalk": "Aucun impact / non applicable",
-          "bike_path": "Barrée",
-          "lines": [
-            [
-              [
-                -73.57304,
-                45.49193
-              ],
-              [
-                -73.57345,
-                45.4916
-              ]
-            ],
-            [
-              [
-                -73.57345,
-                45.4916
-              ],
-              [
-                -73.57408,
-                45.49109
-              ]
-            ],
-            [
-              [
-                -73.57408,
-                45.49109
-              ],
-              [
-                -73.57484,
-                45.49049
-              ]
-            ],
-            [
-              [
-                -73.57484,
-                45.49049
-              ],
-              [
-                -73.57563,
-                45.48987
-              ]
-            ]
-          ],
-          "located": "between"
-        },
-        {
-          "street": "rue Saint-Martin",
-          "from": "Coursol",
-          "to": "Saint-Antoine",
-          "impact": "Voie de stationnement et voie de circulation obstruées",
-          "sidewalk": "Barré",
-          "bike_path": "Aucun impact / non applicable",
-          "lines": [
-            [
-              [
-                -73.57341,
-                45.49077
-              ],
-              [
-                -73.57408,
-                45.49109
-              ]
-            ],
-            [
-              [
-                -73.57324,
-                45.49068
-              ],
-              [
-                -73.57341,
-                45.49077
-              ]
-            ]
-          ],
-          "located": "between"
-        }
-      ],
-      "start_date": "2026-12-29",
-      "end_date": "2026-12-29",
-      "status": "Permis émis",
-      "state": "active",
-      "street_closed": false,
-      "distance_m": 654
     },
     {
       "id": "6b23fdf9ac13d1aee463be8c",
@@ -1836,188 +1734,6 @@
       "distance_m": 773
     },
     {
-      "id": "6b25a4c478cadc439c8e547f",
-      "permit_id": "OCC-2612GH17742545",
-      "reason": "Autre",
-      "zone": "Robert-Bourassa entre Duke et Duke",
-      "borough": "Ville-Marie",
-      "organization": "Développement Squarefootage inc.",
-      "streets": [
-        "boulevard Robert-Bourassa",
-        "rue Saint-Paul Ouest"
-      ],
-      "segments": [
-        {
-          "street": "rue Saint-Paul Ouest",
-          "from": "Dupré",
-          "to": "Duke",
-          "impact": "Rue barrée",
-          "sidewalk": "Barré",
-          "bike_path": "Aucun impact / non applicable",
-          "lines": [
-            [
-              [
-                -73.55805,
-                45.4994
-              ],
-              [
-                -73.55937,
-                45.49809
-              ]
-            ],
-            [
-              [
-                -73.55937,
-                45.49809
-              ],
-              [
-                -73.55969,
-                45.49781
-              ]
-            ],
-            [
-              [
-                -73.56058,
-                45.49692
-              ],
-              [
-                -73.56096,
-                45.49657
-              ]
-            ],
-            [
-              [
-                -73.56017,
-                45.49736
-              ],
-              [
-                -73.56058,
-                45.49692
-              ]
-            ]
-          ],
-          "located": "near-point"
-        },
-        {
-          "street": "boulevard Robert-Bourassa",
-          "from": "Duke",
-          "to": "Duke",
-          "impact": "Voie de circulation obstruée",
-          "sidewalk": "Barré",
-          "bike_path": "Aucun impact / non applicable",
-          "lines": [
-            [
-              [
-                -73.55874,
-                45.49738
-              ],
-              [
-                -73.55969,
-                45.49781
-              ]
-            ],
-            [
-              [
-                -73.55969,
-                45.49781
-              ],
-              [
-                -73.56058,
-                45.49825
-              ]
-            ],
-            [
-              [
-                -73.56058,
-                45.49825
-              ],
-              [
-                -73.56126,
-                45.49855
-              ]
-            ],
-            [
-              [
-                -73.56017,
-                45.49736
-              ],
-              [
-                -73.56106,
-                45.49777
-              ]
-            ],
-            [
-              [
-                -73.56106,
-                45.49777
-              ],
-              [
-                -73.56154,
-                45.49802
-              ]
-            ],
-            [
-              [
-                -73.56154,
-                45.49802
-              ],
-              [
-                -73.56237,
-                45.49878
-              ]
-            ],
-            [
-              [
-                -73.55917,
-                45.49695
-              ],
-              [
-                -73.56017,
-                45.49736
-              ]
-            ],
-            [
-              [
-                -73.56126,
-                45.49855
-              ],
-              [
-                -73.56253,
-                45.49913
-              ]
-            ],
-            [
-              [
-                -73.55762,
-                45.49637
-              ],
-              [
-                -73.55917,
-                45.49695
-              ]
-            ],
-            [
-              [
-                -73.55727,
-                45.49682
-              ],
-              [
-                -73.55874,
-                45.49738
-              ]
-            ]
-          ],
-          "located": "near-point"
-        }
-      ],
-      "start_date": "2026-12-19",
-      "end_date": "2026-12-29",
-      "status": "Permis émis",
-      "state": "active",
-      "street_closed": true,
-      "distance_m": 785
-    },
-    {
       "id": "6b2160a28fbe0003e457ebad",
       "permit_id": "OCC-2612NL13433528",
       "reason": "Construction/rénovation sans excavation",
@@ -2288,6 +2004,56 @@
       "distance_m": 847
     },
     {
+      "id": "6b2446ef8fbe0003e466410f",
+      "permit_id": "OCC-2612XW15196549",
+      "reason": "Construction/rénovation sans excavation",
+      "zone": "McGill College entre De Maisonneuve et Président-Kennedy",
+      "borough": "Ville-Marie",
+      "organization": "EPSYLON CONCEPT INC.",
+      "streets": [
+        "avenue McGill College"
+      ],
+      "segments": [
+        {
+          "street": "avenue McGill College",
+          "from": "De Maisonneuve",
+          "to": "Président-Kennedy",
+          "impact": "Aucun impact / non applicable",
+          "sidewalk": "Obstrué (un passage piéton de 1,5 m est conservé)",
+          "bike_path": "Aucun impact / non applicable",
+          "lines": [
+            [
+              [
+                -73.57281,
+                45.50283
+              ],
+              [
+                -73.57367,
+                45.50325
+              ]
+            ],
+            [
+              [
+                -73.57289,
+                45.50275
+              ],
+              [
+                -73.57373,
+                45.50316
+              ]
+            ]
+          ],
+          "located": "between"
+        }
+      ],
+      "start_date": "2027-01-01",
+      "end_date": "2027-07-15",
+      "status": "Permis émis",
+      "state": "upcoming",
+      "street_closed": false,
+      "distance_m": 847
+    },
+    {
       "id": "6afc8cc5667abf5dcfd8f410",
       "permit_id": "OCC-2611IA15160229",
       "reason": "Construction/rénovation sans excavation",
@@ -2336,6 +2102,56 @@
       "state": "active",
       "street_closed": false,
       "distance_m": 850
+    },
+    {
+      "id": "6b243940ac13d1aee4655056",
+      "permit_id": "OCC-2612MS15186099",
+      "reason": "Construction/rénovation sans excavation",
+      "zone": "De Maisonneuve entre Robert-Bourassa et McGill College",
+      "borough": "Ville-Marie",
+      "organization": "EPSYLON CONCEPT INC.",
+      "streets": [
+        "boulevard De Maisonneuve Ouest"
+      ],
+      "segments": [
+        {
+          "street": "boulevard De Maisonneuve Ouest",
+          "from": "Robert-Bourassa",
+          "to": "McGill College",
+          "impact": "Aucun impact / non applicable",
+          "sidewalk": "Obstrué (un passage piéton de 1,5 m est conservé)",
+          "bike_path": "Aucun impact / non applicable",
+          "lines": [
+            [
+              [
+                -73.57159,
+                45.50407
+              ],
+              [
+                -73.57281,
+                45.50283
+              ]
+            ],
+            [
+              [
+                -73.57281,
+                45.50283
+              ],
+              [
+                -73.57289,
+                45.50275
+              ]
+            ]
+          ],
+          "located": "between"
+        }
+      ],
+      "start_date": "2027-01-01",
+      "end_date": "2027-02-26",
+      "status": "Permis émis",
+      "state": "upcoming",
+      "street_closed": false,
+      "distance_m": 851
     },
     {
       "id": "6b045ad32889b2709faf7918",
@@ -2588,6 +2404,56 @@
       "distance_m": 899
     },
     {
+      "id": "6b243a6aac13d1aee4656d56",
+      "permit_id": "OCC-2612BE19626795",
+      "reason": "Construction/rénovation sans excavation",
+      "zone": "Président-Kennedy entre Victoria et McGill College",
+      "borough": "Ville-Marie",
+      "organization": "EPSYLON CONCEPT INC.",
+      "streets": [
+        "avenue du Président-Kennedy"
+      ],
+      "segments": [
+        {
+          "street": "avenue du Président-Kennedy",
+          "from": "Victoria",
+          "to": "McGill College",
+          "impact": "Aucun impact / non applicable",
+          "sidewalk": "Obstrué (un passage piéton de 1,5 m est conservé)",
+          "bike_path": "Aucun impact / non applicable",
+          "lines": [
+            [
+              [
+                -73.57245,
+                45.50449
+              ],
+              [
+                -73.57306,
+                45.50387
+              ]
+            ],
+            [
+              [
+                -73.57306,
+                45.50387
+              ],
+              [
+                -73.57367,
+                45.50325
+              ]
+            ]
+          ],
+          "located": "between"
+        }
+      ],
+      "start_date": "2027-01-01",
+      "end_date": "2027-03-16",
+      "status": "Permis émis",
+      "state": "upcoming",
+      "street_closed": false,
+      "distance_m": 901
+    },
+    {
       "id": "6b1fe172ac13d1aee4513fe7",
       "permit_id": "OCC-2612FW11697871",
       "reason": "Construction/rénovation sans excavation",
@@ -2664,6 +2530,46 @@
       "end_date": "2026-12-31",
       "status": "Permis émis",
       "state": "active",
+      "street_closed": false,
+      "distance_m": 939
+    },
+    {
+      "id": "6b2442e98fbe0003e4661cc4",
+      "permit_id": "OCC-2612RP15194962",
+      "reason": "Construction/rénovation sans excavation",
+      "zone": "Victoria entre Président-Kennedy et Sherbrooke",
+      "borough": "Ville-Marie",
+      "organization": "EPSYLON CONCEPT INC.",
+      "streets": [
+        "rue Victoria"
+      ],
+      "segments": [
+        {
+          "street": "rue Victoria",
+          "from": "Président-Kennedy",
+          "to": "Sherbrooke",
+          "impact": "Voie de stationnement obstruée",
+          "sidewalk": "Aucun impact / non applicable",
+          "bike_path": "Aucun impact / non applicable",
+          "lines": [
+            [
+              [
+                -73.57306,
+                45.50387
+              ],
+              [
+                -73.57407,
+                45.50437
+              ]
+            ]
+          ],
+          "located": "between"
+        }
+      ],
+      "start_date": "2027-01-01",
+      "end_date": "2027-07-15",
+      "status": "Permis émis",
+      "state": "upcoming",
       "street_closed": false,
       "distance_m": 939
     },
