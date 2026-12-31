@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-30T20:35:29.538771+00:00",
+  "generated": "2026-12-31T17:41:13.271044+00:00",
   "source": "Ville de Montréal — Entraves et travaux en cours",
   "source_url": "https://donnees.montreal.ca/dataset/667342f7-f667-4c3c-9837-65e81312cd8d",
   "attribution": "Données: Ville de Montréal",
@@ -12,8 +12,8 @@
   "radius_m": 1000,
   "horizon_days": 14,
   "counts": {
-    "scanned": 519,
-    "in_radius": 51,
+    "scanned": 497,
+    "in_radius": 50,
     "reported": 49,
     "active": 44,
     "upcoming": 5
@@ -1038,96 +1038,6 @@
       "distance_m": 613
     },
     {
-      "id": "6b2a9996f2c43cc60436a53c",
-      "permit_id": "OCC-2612BQ19669028",
-      "reason": "Entretien",
-      "zone": "William entre Peel et Saint-Thomas",
-      "borough": "Le Sud-Ouest",
-      "organization": "Hydro-Québec-Entrave courte durée",
-      "streets": [
-        "rue William"
-      ],
-      "segments": [
-        {
-          "street": "rue William",
-          "from": "Peel",
-          "to": "Saint-Thomas",
-          "impact": "Rue barrée",
-          "sidewalk": "Barré",
-          "bike_path": "Aucun impact / non applicable",
-          "lines": [
-            [
-              [
-                -73.56134,
-                45.49477
-              ],
-              [
-                -73.5617,
-                45.49426
-              ]
-            ],
-            [
-              [
-                -73.5617,
-                45.49426
-              ],
-              [
-                -73.5621,
-                45.49369
-              ]
-            ],
-            [
-              [
-                -73.5621,
-                45.49369
-              ],
-              [
-                -73.56251,
-                45.49311
-              ]
-            ],
-            [
-              [
-                -73.56251,
-                45.49311
-              ],
-              [
-                -73.56256,
-                45.49302
-              ]
-            ],
-            [
-              [
-                -73.56256,
-                45.49302
-              ],
-              [
-                -73.56306,
-                45.49228
-              ]
-            ],
-            [
-              [
-                -73.56306,
-                45.49228
-              ],
-              [
-                -73.56338,
-                45.49177
-              ]
-            ]
-          ],
-          "located": "between"
-        }
-      ],
-      "start_date": "2026-12-30",
-      "end_date": "2026-12-30",
-      "status": "Permis émis",
-      "state": "active",
-      "street_closed": true,
-      "distance_m": 626
-    },
-    {
       "id": "6b21a440ac13d1aee45a8388",
       "permit_id": "OCC-2612NC14369960",
       "reason": "Autre",
@@ -1186,6 +1096,66 @@
       "state": "active",
       "street_closed": false,
       "distance_m": 627
+    },
+    {
+      "id": "6b22e2fa8fbe0003e4616410",
+      "permit_id": "OCC-2612LM14386992",
+      "reason": "Autre",
+      "zone": "Inspecteur entre Saint-Paul et Saint-Maurice",
+      "borough": "Le Sud-Ouest",
+      "organization": "Tisseur Inc.",
+      "streets": [
+        "rue de l'Inspecteur"
+      ],
+      "segments": [
+        {
+          "street": "rue de l'Inspecteur",
+          "from": "Saint-Paul",
+          "to": "Saint-Maurice",
+          "impact": "Voie de stationnement obstruée",
+          "sidewalk": "Obstrué (un passage piéton de 1,5 m est conservé)",
+          "bike_path": "Aucun impact / non applicable",
+          "lines": [
+            [
+              [
+                -73.56008,
+                45.49613
+              ],
+              [
+                -73.56096,
+                45.49657
+              ]
+            ],
+            [
+              [
+                -73.56096,
+                45.49657
+              ],
+              [
+                -73.56181,
+                45.49698
+              ]
+            ],
+            [
+              [
+                -73.56181,
+                45.49698
+              ],
+              [
+                -73.56204,
+                45.4971
+              ]
+            ]
+          ],
+          "located": "between"
+        }
+      ],
+      "start_date": "2027-01-02",
+      "end_date": "2027-01-03",
+      "status": "Permis émis",
+      "state": "upcoming",
+      "street_closed": false,
+      "distance_m": 629
     },
     {
       "id": "6aecbc502889b2709f3f0a05",
@@ -2791,7 +2761,7 @@
       "start_date": "2026-12-31",
       "end_date": "2026-12-31",
       "status": "Permis émis",
-      "state": "upcoming",
+      "state": "active",
       "street_closed": false,
       "distance_m": 999
     }
