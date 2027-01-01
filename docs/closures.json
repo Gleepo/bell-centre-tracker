@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-31T17:41:13.271044+00:00",
+  "generated": "2027-01-01T17:55:33.581491+00:00",
   "source": "Ville de Montréal — Entraves et travaux en cours",
   "source_url": "https://donnees.montreal.ca/dataset/667342f7-f667-4c3c-9837-65e81312cd8d",
   "attribution": "Données: Ville de Montréal",
@@ -12,11 +12,11 @@
   "radius_m": 1000,
   "horizon_days": 14,
   "counts": {
-    "scanned": 497,
-    "in_radius": 50,
-    "reported": 49,
-    "active": 44,
-    "upcoming": 5
+    "scanned": 471,
+    "in_radius": 51,
+    "reported": 41,
+    "active": 38,
+    "upcoming": 3
   },
   "closures": [
     {
@@ -288,56 +288,6 @@
       "distance_m": 287
     },
     {
-      "id": "69bd91862f414e0012ea4167",
-      "permit_id": "OCC-2603RQ19527352",
-      "reason": "Construction/rénovation avec excavation",
-      "zone": "Versailles entre Bonaventure et Saint-Antoine",
-      "borough": "Ville-Marie",
-      "organization": "CORPORATION MAISON LUCIEN-L'ALLIER, MONTRÉAL",
-      "streets": [
-        "rue de Versailles"
-      ],
-      "segments": [
-        {
-          "street": "rue de Versailles",
-          "from": "Bonaventure",
-          "to": "Saint-Antoine",
-          "impact": "Voie de stationnement obstruée",
-          "sidewalk": "Barré",
-          "bike_path": "Aucun impact / non applicable",
-          "lines": [
-            [
-              [
-                -73.56868,
-                45.49275
-              ],
-              [
-                -73.56907,
-                45.49294
-              ]
-            ],
-            [
-              [
-                -73.56907,
-                45.49294
-              ],
-              [
-                -73.57077,
-                45.49376
-              ]
-            ]
-          ],
-          "located": "between"
-        }
-      ],
-      "start_date": "2026-03-25",
-      "end_date": "2026-12-31",
-      "status": "Permis émis",
-      "state": "active",
-      "street_closed": false,
-      "distance_m": 294
-    },
-    {
       "id": "6af762b3667abf5dcfc8da77",
       "permit_id": "OCC-2611ZO11064101",
       "reason": "Construction/rénovation sans excavation",
@@ -576,66 +526,6 @@
       "distance_m": 305
     },
     {
-      "id": "6973a5c07cd3be00129b8d76",
-      "permit_id": "OCC-2601GD19626574",
-      "reason": "Construction/rénovation avec excavation",
-      "zone": "Cathédrale entre Saint-Jacques et De La Gauchetière",
-      "borough": "Ville-Marie",
-      "organization": "Pomerleau",
-      "streets": [
-        "rue de la Cathédrale"
-      ],
-      "segments": [
-        {
-          "street": "rue de la Cathédrale",
-          "from": "Saint-Jacques",
-          "to": "De La Gauchetière",
-          "impact": "Rue barrée",
-          "sidewalk": "Aucun impact / non applicable",
-          "bike_path": "Aucun impact / non applicable",
-          "lines": [
-            [
-              [
-                -73.56401,
-                45.49657
-              ],
-              [
-                -73.56469,
-                45.49689
-              ]
-            ],
-            [
-              [
-                -73.56469,
-                45.49689
-              ],
-              [
-                -73.56603,
-                45.49752
-              ]
-            ],
-            [
-              [
-                -73.56603,
-                45.49752
-              ],
-              [
-                -73.56726,
-                45.49811
-              ]
-            ]
-          ],
-          "located": "between"
-        }
-      ],
-      "start_date": "2026-01-26",
-      "end_date": "2026-12-31",
-      "status": "Permis émis",
-      "state": "active",
-      "street_closed": true,
-      "distance_m": 318
-    },
-    {
       "id": "685e913c6851db0019cc4171",
       "permit_id": "OCC-2507OP01284102",
       "reason": "Égouts et aqueducs - Excavation",
@@ -812,6 +702,132 @@
       "distance_m": 440
     },
     {
+      "id": "6b205099ac13d1aee4555af7",
+      "permit_id": "OCC-2612JQ12713592",
+      "reason": "Puits d'accès - Construction/réparation",
+      "zone": "Argyle entre Lucien-L'Allier et Guy",
+      "borough": "Ville-Marie",
+      "organization": "Pronex Excavation",
+      "streets": [
+        "avenue Argyle",
+        "rue Guy"
+      ],
+      "segments": [
+        {
+          "street": "avenue Argyle",
+          "from": "Lucien-L'Allier",
+          "to": "Guy",
+          "impact": "Voie de stationnement et voie de circulation obstruées",
+          "sidewalk": "Barré",
+          "bike_path": "Barrée",
+          "lines": [
+            [
+              [
+                -73.57122,
+                45.49481
+              ],
+              [
+                -73.57322,
+                45.49298
+              ]
+            ]
+          ],
+          "located": "between"
+        },
+        {
+          "street": "rue Guy",
+          "from": "Saint-Antoine",
+          "to": "René-Lévesque",
+          "impact": "Voie de stationnement et voie de circulation obstruées",
+          "sidewalk": "Barré",
+          "bike_path": "Barrée",
+          "lines": [
+            [
+              [
+                -73.57322,
+                45.49298
+              ],
+              [
+                -73.57495,
+                45.49379
+              ]
+            ],
+            [
+              [
+                -73.57175,
+                45.49227
+              ],
+              [
+                -73.57228,
+                45.49253
+              ]
+            ],
+            [
+              [
+                -73.5759,
+                45.4942
+              ],
+              [
+                -73.5752,
+                45.49395
+              ],
+              [
+                -73.57509,
+                45.49385
+              ]
+            ],
+            [
+              [
+                -73.57495,
+                45.49379
+              ],
+              [
+                -73.57509,
+                45.49385
+              ]
+            ],
+            [
+              [
+                -73.57228,
+                45.49253
+              ],
+              [
+                -73.5728,
+                45.49277
+              ]
+            ],
+            [
+              [
+                -73.5728,
+                45.49277
+              ],
+              [
+                -73.57306,
+                45.4929
+              ]
+            ],
+            [
+              [
+                -73.57306,
+                45.4929
+              ],
+              [
+                -73.57322,
+                45.49298
+              ]
+            ]
+          ],
+          "located": "between"
+        }
+      ],
+      "start_date": "2027-01-03",
+      "end_date": "2027-02-14",
+      "status": "Permis émis",
+      "state": "upcoming",
+      "street_closed": false,
+      "distance_m": 444
+    },
+    {
       "id": "6af239172889b2709f582798",
       "permit_id": "OCC-2611IB14418638",
       "reason": "Construction/rénovation sans excavation",
@@ -860,6 +876,166 @@
       "state": "active",
       "street_closed": false,
       "distance_m": 474
+    },
+    {
+      "id": "6b204d4fac13d1aee4553e3f",
+      "permit_id": "OCC-2612DS12702023",
+      "reason": "Puits d'accès - Construction/réparation",
+      "zone": "Guy entre Guy et René-Lévesque",
+      "borough": "Ville-Marie",
+      "organization": "Pronex Excavation",
+      "streets": [
+        "boulevard René-Lévesque Ouest",
+        "rue Guy"
+      ],
+      "segments": [
+        {
+          "street": "boulevard René-Lévesque Ouest",
+          "from": "Bishop",
+          "to": "Guy",
+          "impact": "Voie de stationnement et voie de circulation obstruées",
+          "sidewalk": "Barré",
+          "bike_path": "Barrée",
+          "lines": [
+            [
+              [
+                -73.57313,
+                45.49588
+              ],
+              [
+                -73.5737,
+                45.49529
+              ]
+            ],
+            [
+              [
+                -73.5737,
+                45.49529
+              ],
+              [
+                -73.57441,
+                45.49456
+              ]
+            ],
+            [
+              [
+                -73.57441,
+                45.49456
+              ],
+              [
+                -73.57509,
+                45.49385
+              ]
+            ],
+            [
+              [
+                -73.57306,
+                45.49575
+              ],
+              [
+                -73.57356,
+                45.49522
+              ]
+            ],
+            [
+              [
+                -73.57356,
+                45.49522
+              ],
+              [
+                -73.57426,
+                45.4945
+              ]
+            ],
+            [
+              [
+                -73.57426,
+                45.4945
+              ],
+              [
+                -73.57495,
+                45.49379
+              ]
+            ]
+          ],
+          "located": "between"
+        },
+        {
+          "street": "rue Guy",
+          "from": "Guy",
+          "to": "René-Lévesque",
+          "impact": "Voie de stationnement et voie de circulation obstruées",
+          "sidewalk": "Barré",
+          "bike_path": "Barrée",
+          "lines": [
+            [
+              [
+                -73.57322,
+                45.49298
+              ],
+              [
+                -73.57495,
+                45.49379
+              ]
+            ],
+            [
+              [
+                -73.5759,
+                45.4942
+              ],
+              [
+                -73.57783,
+                45.49504
+              ]
+            ],
+            [
+              [
+                -73.5759,
+                45.4942
+              ],
+              [
+                -73.5752,
+                45.49395
+              ],
+              [
+                -73.57509,
+                45.49385
+              ]
+            ],
+            [
+              [
+                -73.57509,
+                45.49385
+              ],
+              [
+                -73.57568,
+                45.49405
+              ],
+              [
+                -73.5759,
+                45.4942
+              ]
+            ],
+            [
+              [
+                -73.57495,
+                45.49379
+              ],
+              [
+                -73.57509,
+                45.49385
+              ]
+            ]
+          ],
+          "located": "near-point"
+        }
+      ],
+      "start_date": "2027-01-03",
+      "end_date": "2027-02-14",
+      "status": "Permis émis",
+      "state": "upcoming",
+      "street_closed": false,
+      "distance_m": 496
     },
     {
       "id": "6b0700e72889b2709fbc1ee7",
@@ -1874,106 +2050,6 @@
       "distance_m": 795
     },
     {
-      "id": "69c2efc52f414e0012ea7f1d",
-      "permit_id": "OCC-2603CG21291975",
-      "reason": "Construction/rénovation sans excavation",
-      "zone": "McGill College entre De Maisonneuve et Président-Kennedy",
-      "borough": "Ville-Marie",
-      "organization": "EPSYLON CONCEPT INC.",
-      "streets": [
-        "avenue McGill College"
-      ],
-      "segments": [
-        {
-          "street": "avenue McGill College",
-          "from": "De Maisonneuve",
-          "to": "Président-Kennedy",
-          "impact": "Aucun impact / non applicable",
-          "sidewalk": "Obstrué (un passage piéton de 1,5 m est conservé)",
-          "bike_path": "Aucun impact / non applicable",
-          "lines": [
-            [
-              [
-                -73.57281,
-                45.50283
-              ],
-              [
-                -73.57367,
-                45.50325
-              ]
-            ],
-            [
-              [
-                -73.57289,
-                45.50275
-              ],
-              [
-                -73.57373,
-                45.50316
-              ]
-            ]
-          ],
-          "located": "between"
-        }
-      ],
-      "start_date": "2026-03-20",
-      "end_date": "2026-12-31",
-      "status": "Permis émis",
-      "state": "active",
-      "street_closed": false,
-      "distance_m": 833
-    },
-    {
-      "id": "6a8de9878d88dc00127d1d7f",
-      "permit_id": "OCC-2608SW22111657",
-      "reason": "Construction/rénovation sans excavation",
-      "zone": "McGill College entre De Maisonneuve et Président-Kennedy",
-      "borough": "Ville-Marie",
-      "organization": "EPSYLON CONCEPT INC.",
-      "streets": [
-        "avenue McGill College"
-      ],
-      "segments": [
-        {
-          "street": "avenue McGill College",
-          "from": "De Maisonneuve",
-          "to": "Président-Kennedy",
-          "impact": "Aucun impact / non applicable",
-          "sidewalk": "Obstrué (un passage piéton de 1,5 m est conservé)",
-          "bike_path": "Aucun impact / non applicable",
-          "lines": [
-            [
-              [
-                -73.57281,
-                45.50283
-              ],
-              [
-                -73.57367,
-                45.50325
-              ]
-            ],
-            [
-              [
-                -73.57289,
-                45.50275
-              ],
-              [
-                -73.57373,
-                45.50316
-              ]
-            ]
-          ],
-          "located": "between"
-        }
-      ],
-      "start_date": "2026-08-22",
-      "end_date": "2026-12-31",
-      "status": "Permis émis",
-      "state": "active",
-      "street_closed": false,
-      "distance_m": 847
-    },
-    {
       "id": "6b2446ef8fbe0003e466410f",
       "permit_id": "OCC-2612XW15196549",
       "reason": "Construction/rénovation sans excavation",
@@ -2019,59 +2095,9 @@
       "start_date": "2027-01-01",
       "end_date": "2027-07-15",
       "status": "Permis émis",
-      "state": "upcoming",
-      "street_closed": false,
-      "distance_m": 847
-    },
-    {
-      "id": "6afc8cc5667abf5dcfd8f410",
-      "permit_id": "OCC-2611IA15160229",
-      "reason": "Construction/rénovation sans excavation",
-      "zone": "De Maisonneuve entre Robert-Bourassa et McGill College",
-      "borough": "Ville-Marie",
-      "organization": "EPSYLON CONCEPT INC.",
-      "streets": [
-        "boulevard De Maisonneuve Ouest"
-      ],
-      "segments": [
-        {
-          "street": "boulevard De Maisonneuve Ouest",
-          "from": "Robert-Bourassa",
-          "to": "McGill College",
-          "impact": "Aucun impact / non applicable",
-          "sidewalk": "Obstrué (un passage piéton de 1,5 m est conservé)",
-          "bike_path": "Aucun impact / non applicable",
-          "lines": [
-            [
-              [
-                -73.57159,
-                45.50407
-              ],
-              [
-                -73.57281,
-                45.50283
-              ]
-            ],
-            [
-              [
-                -73.57281,
-                45.50283
-              ],
-              [
-                -73.57289,
-                45.50275
-              ]
-            ]
-          ],
-          "located": "between"
-        }
-      ],
-      "start_date": "2026-11-18",
-      "end_date": "2026-12-31",
-      "status": "Permis émis",
       "state": "active",
       "street_closed": false,
-      "distance_m": 850
+      "distance_m": 847
     },
     {
       "id": "6b243940ac13d1aee4655056",
@@ -2119,7 +2145,7 @@
       "start_date": "2027-01-01",
       "end_date": "2027-02-26",
       "status": "Permis émis",
-      "state": "upcoming",
+      "state": "active",
       "street_closed": false,
       "distance_m": 851
     },
@@ -2234,56 +2260,6 @@
       "distance_m": 885
     },
     {
-      "id": "6abe8f0f8c75940013f07c86",
-      "permit_id": "OCC-2610HW03917930",
-      "reason": "Construction/rénovation sans excavation",
-      "zone": "Président-Kennedy entre Victoria et McGill College",
-      "borough": "Ville-Marie",
-      "organization": "EPSYLON CONCEPT INC.",
-      "streets": [
-        "avenue du Président-Kennedy"
-      ],
-      "segments": [
-        {
-          "street": "avenue du Président-Kennedy",
-          "from": "Victoria",
-          "to": "McGill College",
-          "impact": "Aucun impact / non applicable",
-          "sidewalk": "Obstrué (un passage piéton de 1,5 m est conservé)",
-          "bike_path": "Aucun impact / non applicable",
-          "lines": [
-            [
-              [
-                -73.57245,
-                45.50449
-              ],
-              [
-                -73.57306,
-                45.50387
-              ]
-            ],
-            [
-              [
-                -73.57306,
-                45.50387
-              ],
-              [
-                -73.57367,
-                45.50325
-              ]
-            ]
-          ],
-          "located": "between"
-        }
-      ],
-      "start_date": "2026-10-06",
-      "end_date": "2026-12-31",
-      "status": "Permis émis",
-      "state": "active",
-      "street_closed": false,
-      "distance_m": 887
-    },
-    {
       "id": "6afb59382889b2709f842af9",
       "permit_id": "OCC-2611PN14271134",
       "reason": "Construction/rénovation sans excavation",
@@ -2318,56 +2294,6 @@
       ],
       "start_date": "2026-03-30",
       "end_date": "2027-04-01",
-      "status": "Permis émis",
-      "state": "active",
-      "street_closed": false,
-      "distance_m": 899
-    },
-    {
-      "id": "6aeb3275d4f58c1f36cbbfd6",
-      "permit_id": "OCC-2611IK03194812",
-      "reason": "Construction/rénovation sans excavation",
-      "zone": "Président-Kennedy entre Victoria et McGill College",
-      "borough": "Ville-Marie",
-      "organization": "EPSYLON CONCEPT INC.",
-      "streets": [
-        "avenue du Président-Kennedy"
-      ],
-      "segments": [
-        {
-          "street": "avenue du Président-Kennedy",
-          "from": "Victoria",
-          "to": "McGill College",
-          "impact": "Aucun impact / non applicable",
-          "sidewalk": "Obstrué (un passage piéton de 1,5 m est conservé)",
-          "bike_path": "Aucun impact / non applicable",
-          "lines": [
-            [
-              [
-                -73.57245,
-                45.50449
-              ],
-              [
-                -73.57306,
-                45.50387
-              ]
-            ],
-            [
-              [
-                -73.57306,
-                45.50387
-              ],
-              [
-                -73.57367,
-                45.50325
-              ]
-            ]
-          ],
-          "located": "between"
-        }
-      ],
-      "start_date": "2026-10-19",
-      "end_date": "2026-12-31",
       "status": "Permis émis",
       "state": "active",
       "street_closed": false,
@@ -2419,7 +2345,7 @@
       "start_date": "2027-01-01",
       "end_date": "2027-03-16",
       "status": "Permis émis",
-      "state": "upcoming",
+      "state": "active",
       "street_closed": false,
       "distance_m": 901
     },
@@ -2464,46 +2390,6 @@
       "distance_m": 918
     },
     {
-      "id": "696a9242827929001233deec",
-      "permit_id": "OCC-2601DT16050320",
-      "reason": "Construction/rénovation sans excavation",
-      "zone": "Victoria entre Président-Kennedy et Sherbrooke",
-      "borough": "Ville-Marie",
-      "organization": "EPSYLON CONCEPT INC.",
-      "streets": [
-        "rue Victoria"
-      ],
-      "segments": [
-        {
-          "street": "rue Victoria",
-          "from": "Président-Kennedy",
-          "to": "Sherbrooke",
-          "impact": "Voie de stationnement obstruée",
-          "sidewalk": "Aucun impact / non applicable",
-          "bike_path": "Aucun impact / non applicable",
-          "lines": [
-            [
-              [
-                -73.57306,
-                45.50387
-              ],
-              [
-                -73.57407,
-                45.50437
-              ]
-            ]
-          ],
-          "located": "between"
-        }
-      ],
-      "start_date": "2026-01-19",
-      "end_date": "2026-12-31",
-      "status": "Permis émis",
-      "state": "active",
-      "street_closed": false,
-      "distance_m": 939
-    },
-    {
       "id": "6b2442e98fbe0003e4661cc4",
       "permit_id": "OCC-2612RP15194962",
       "reason": "Construction/rénovation sans excavation",
@@ -2539,7 +2425,7 @@
       "start_date": "2027-01-01",
       "end_date": "2027-07-15",
       "status": "Permis émis",
-      "state": "upcoming",
+      "state": "active",
       "street_closed": false,
       "distance_m": 939
     },
@@ -2602,46 +2488,6 @@
       "state": "active",
       "street_closed": false,
       "distance_m": 956
-    },
-    {
-      "id": "6b1aaf82ac13d1aee43f4ac5",
-      "permit_id": "OCC-2612JW08348619",
-      "reason": "Construction/rénovation sans excavation",
-      "zone": "Drummond entre Mountain et Docteur-Penfield",
-      "borough": "Ville-Marie",
-      "organization": "SMR Experts Inc.",
-      "streets": [
-        "rue Drummond"
-      ],
-      "segments": [
-        {
-          "street": "rue Drummond",
-          "from": "Mountain",
-          "to": "Docteur-Penfield",
-          "impact": "Aucun impact / non applicable",
-          "sidewalk": "Obstrué (un passage piéton de 1,5 m est conservé)",
-          "bike_path": "Aucun impact / non applicable",
-          "lines": [
-            [
-              [
-                -73.57863,
-                45.50073
-              ],
-              [
-                -73.58117,
-                45.50195
-              ]
-            ]
-          ],
-          "located": "between"
-        }
-      ],
-      "start_date": "2026-11-28",
-      "end_date": "2026-12-31",
-      "status": "Permis émis",
-      "state": "active",
-      "street_closed": false,
-      "distance_m": 959
     },
     {
       "id": "6b19c16e8fbe0003e4433977",
@@ -2724,46 +2570,6 @@
       "state": "active",
       "street_closed": false,
       "distance_m": 996
-    },
-    {
-      "id": "6b2517a68fbe0003e466dbf2",
-      "permit_id": "OCC-2612EW15169507",
-      "reason": "Entretien",
-      "zone": "Drummond entre Mountain et Docteur-Penfield",
-      "borough": "Ville-Marie",
-      "organization": "Hydro-Québec-Entrave courte durée",
-      "streets": [
-        "rue Drummond"
-      ],
-      "segments": [
-        {
-          "street": "rue Drummond",
-          "from": "Mountain",
-          "to": "Docteur-Penfield",
-          "impact": "Voie de stationnement et voie de circulation obstruées",
-          "sidewalk": "Barré",
-          "bike_path": "Aucun impact / non applicable",
-          "lines": [
-            [
-              [
-                -73.57863,
-                45.50073
-              ],
-              [
-                -73.58117,
-                45.50195
-              ]
-            ]
-          ],
-          "located": "between"
-        }
-      ],
-      "start_date": "2026-12-31",
-      "end_date": "2026-12-31",
-      "status": "Permis émis",
-      "state": "active",
-      "street_closed": false,
-      "distance_m": 999
     }
   ]
 }
